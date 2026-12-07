@@ -7,10 +7,10 @@ window.PORTFOLIO = {
   */
   "album": [],
   "extracurricular": [
-    { "title": "aaaa", "media": "assets/extracurricular/sports-instructor-certificate-v2.jpg", "caption": "Sports Instructor for All, Level 2 (Bodybuilding). Ministry of Culture, Sports and Tourism, Dec. 2023", "alt": "Level 2 bodybuilding sports instructor certificate" },
-    { "title": "bbbb", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "caption": "Deadlift", "alt": "Deadlift" },
-    { "title": "cccc", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "caption": "Squat", "alt": "Squat" },
-    { "title": "dddd", "media": "assets/extracurricular/deadlift-event.mp4", "poster": "assets/extracurricular/deadlift-event.jpg", "caption": "Deadlift at an outdoor event", "alt": "Deadlift at an outdoor event" }
+    { "title": "Level 2 Sports Instructor, Bodybuilding", "media": "assets/extracurricular/sports-instructor-certificate-v2.jpg", "caption": "Ministry of Culture, Sports and Tourism, Dec. 2023", "alt": "Level 2 bodybuilding sports instructor certificate" },
+    { "title": "CDL (Conventional Deadlift) PR 🔥270kg (≈ 605lbs)", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "alt": "Deadlift" },
+    { "title": "Squat 205kg (≈ 465lbs)", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "alt": "Squat" },
+    { "title": "1st place 🥇 SNU College of Engineering Student Deadlift Competition, 2024", "media": "assets/extracurricular/deadlift-event.mp4", "poster": "assets/extracurricular/deadlift-event.jpg", "alt": "Deadlift at an outdoor event" }
   ],
   "name": "Sanghyun Cho",
   "initials": "SC",
