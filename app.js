@@ -201,10 +201,8 @@
   function renderExtracurricular() {
     const items = Array.isArray(d.extracurricular) ? d.extracurricular : [];
     albumList = items.map(x => ({ src: x.media, alt: x.alt, project: x.title, caption: x.detail || x.caption || x.title, video: /\.mp4$/i.test(x.media), gray: true }));
-    const card = (x, i) => `<button class="activity-card" type="button" data-i="${i}" aria-label="Enlarge: ${esc(x.title)}"><span class="activity-thumb">${albumList[i].video ? `<video autoplay muted loop playsinline preload="auto" poster="${safe(x.poster)}" src="${safe(x.media)}"></video>` : `<img class="contain" src="${safe(x.media)}" alt="${esc(x.alt)}">`}</span><strong>${esc(x.title)}</strong>${x.detail ? `<span class="activity-detail">${esc(x.detail)}</span>` : ''}</button>`;
-    // mosaic: "col" (1-3) in content.js picks the column for each item
-    const column = n => items.map((x, i) => (x.col || 1) === n ? card(x, i) : '').join('');
-    main.innerHTML = `<div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1><div class="activity-mosaic">${[1, 2, 3].map(n => `<div>${column(n)}</div>`).join('')}</div>`;
+    const card = (x, i) => `<button class="activity-card" style="--w:${Number(x.width) || 232};--focus:${esc(x.focus || '50% 50%')}" type="button" data-i="${i}" aria-label="Enlarge: ${esc(x.title)}"><span class="activity-thumb">${albumList[i].video ? `<video autoplay muted loop playsinline preload="auto" poster="${safe(x.poster)}" src="${safe(x.media)}"></video>` : `<img class="contain" src="${safe(x.media)}" alt="${esc(x.alt)}">`}</span><strong>${esc(x.title)}</strong>${x.detail ? `<span class="activity-detail">${esc(x.detail)}</span>` : ''}</button>`;
+    main.innerHTML = `<div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1><div class="activity-mosaic">${items.map(card).join('')}</div>`;
     main.querySelectorAll('video').forEach(v => { v.muted = true; v.play().catch(() => {}); });
     main.querySelectorAll('.activity-card').forEach(c => c.addEventListener('click', () => openAlbum(Number(c.dataset.i))));
     index([]);
