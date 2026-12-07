@@ -27,7 +27,7 @@
     return '<ul class="contact-list">' + items.join('') + '</ul>';
   };
   const labLink = () => safe(d.labUrl) ? `<a href="${safe(d.labUrl)}" target="_blank" rel="noopener noreferrer">${esc(d.lab)}</a>` : esc(d.lab);
-  const nav = [['about','About'],['research','Research'],['projects','Projects'],['publications','Publications'],['exercise','Exercise'],['album','Album']];
+  const nav = [['about','About'],['research','Research'],['projects','Projects'],['publications','Publications'],['extracurricular','Extracurricular Activities'],['album','Album']];
   const tags = items => `<div class="tags">${items.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>`;
   const draft = () => d.draft ? '<div class="draft-note"><span class="draft-dot"></span>Portfolio draft · Images and videos to be added.</div>' : '';
   const projectHref = p => `#project/${encodeURIComponent(p.id)}`;
@@ -198,9 +198,16 @@
       video: /\.(mp4|webm|ogv|mov)(\?.*)?$/i.test(a.media)
     }));
   }
-  function renderExercise() {
-    const list = (Array.isArray(d.exercise) ? d.exercise : []).filter(x => x && x.title);
-    main.innerHTML = `<div class="eyebrow">Beyond research</div><h1>Exercise</h1>${list.length ? `<div class="exercise-list">${list.map(x => `<div class="exercise-item"><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ''}</div>`).join('')}</div>` : `<p class="pending">Coming soon.</p>`}`;
+  function renderExtracurricular() {
+    const items = Array.isArray(d.extracurricular) ? d.extracurricular : [];
+    const blocks = items.map((x, i) => {
+      const body = /\.mp4$/i.test(x.media)
+        ? `<video controls muted loop playsinline preload="metadata" poster="${safe(x.poster)}" aria-label="${esc(x.alt)}"><source src="${safe(x.media)}" type="video/mp4">Your browser does not support this video.</video>`
+        : `<a href="${safe(x.media)}" target="_blank" rel="noopener noreferrer"><img src="${safe(x.media)}" alt="${esc(x.alt)}" loading="lazy"></a>`;
+      return `<section class="activity" id="activity-${i}"><h2 class="section-heading">${esc(x.title)}</h2><figure>${body}${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure></section>`;
+    }).join('');
+    main.innerHTML = `<div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1>${blocks}`;
+    index(items.map((x, i) => [`activity-${i}`, x.title]), true);
   }
   function renderAlbum() {
     albumList = albumItems();
@@ -262,12 +269,13 @@
     closeAlbum();
     const hash = location.hash.slice(1) || 'about';
     const [page, ...parts] = hash.split('/');
-    const key = ['research','projects','project','about','publications','cv','exercise','album'].includes(page) ? page : 'about';
+    const name = page === 'exercise' ? 'extracurricular' : page;
+    const key = ['research','projects','project','about','publications','cv','extracurricular','album'].includes(name) ? name : 'about';
     const p = key==='project' ? d.projects.find(x=>x.id===decode(parts[0] || '')) : null;
     renderProfile(key === 'project' ? (p?.kind==='research' ? 'research' : 'projects') : key);
     if (key === 'project') renderProject(decode(parts[0] || ''));
-    else ({research:renderResearch,projects:renderProjects,about:renderAbout,publications:renderPublications,cv:renderCV,exercise:renderExercise,album:renderAlbum})[key]();
-    document.title = `${key === 'project' ? (p?.title || 'Project') : ({research:'Research',projects:'Projects',about:'About',publications:'Publications',cv:'CV',exercise:'Exercise',album:'Album'})[key]} | ${d.name}`;
+    else ({research:renderResearch,projects:renderProjects,about:renderAbout,publications:renderPublications,cv:renderCV,extracurricular:renderExtracurricular,album:renderAlbum})[key]();
+    document.title = `${key === 'project' ? (p?.title || 'Project') : ({research:'Research',projects:'Projects',about:'About',publications:'Publications',cv:'CV',extracurricular:'Extracurricular Activities',album:'Album'})[key]} | ${d.name}`;
     window.scrollTo({top:0,behavior:'instant'});
     document.getElementById('topnav').classList.remove('open');
     document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');
