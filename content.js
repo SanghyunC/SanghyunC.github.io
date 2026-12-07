@@ -670,67 +670,6 @@ window.PORTFOLIO = {
       "stats": []
     },
     {
-      "id": "smart-planter",
-      "title": "Smart Plant Pot",
-      "kind": "project",
-      "category": "Embedded systems · Entrepreneurship",
-      "summary": "An Arduino-based smart planter for nutrient, humidity, and temperature control, developed by Team ALOE.",
-      "contribution": "Founded the team and led product planning, hardware design, prototype development, and application development.",
-      "period": "Sep. 2021 – Jun. 2022",
-      "role": "Founder, CEO & CTO · Team ALOE",
-      "badge": "",
-      "media": "assets/covers/smart-planter.jpg",
-      "poster": "",
-      "mediaAlt": "Original ALOE sketch of a circular display on a soil stake and a pot-rim clip",
-      "mediaLabel": "Smart Plant Pot",
-      "mediaHint": "Project image or video to be added",
-      "sections": [
-        {
-          "heading": "Product concept",
-          "body": "Develop a smart planter for nutrient, humidity, and temperature control.",
-          "media": "",
-          "mediaAlt": "",
-          "caption": ""
-        },
-        {
-          "heading": "Design & implementation",
-          "body": "Designed hardware using CAD and developed an Arduino-based prototype with Python programming.",
-          "media": "",
-          "mediaAlt": "",
-          "caption": ""
-        },
-        {
-          "heading": "Leadership",
-          "body": "Founded Team ALOE, recruited six team members, and led product planning, prototype development, and application development.",
-          "media": "",
-          "mediaAlt": "",
-          "caption": ""
-        }
-      ],
-      "figures": [],
-      "links": [],
-      "roles": [
-        {
-          "title": "Founding & planning",
-          "body": "Founded Team ALOE, recruited six team members, and led product planning."
-        },
-        {
-          "title": "Hardware",
-          "body": "Designed the hardware using CAD."
-        },
-        {
-          "title": "Prototype & app",
-          "body": "Developed an Arduino-based prototype with Python and led application development."
-        }
-      ],
-      "stats": [
-        {
-          "value": "6",
-          "label": "Team members recruited as founder"
-        }
-      ]
-    },
-    {
       "id": "kzg-commitments",
       "title": "KZG Commitments and Proto-Danksharding",
       "kind": "project",
