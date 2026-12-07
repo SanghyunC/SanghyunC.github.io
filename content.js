@@ -7,11 +7,12 @@ window.PORTFOLIO = {
   */
   "album": [],
   "extracurricular": [
-    { "title": "Level 2 Sports Instructor, Bodybuilding", "media": "assets/extracurricular/sports-instructor-certificate-v2.jpg", "caption": "Ministry of Culture, Sports and Tourism, Dec. 2023", "alt": "Level 2 bodybuilding sports instructor certificate" },
-    { "wide": true, "title": "CDL (Conventional Deadlift) PR", "detail": "🔥270kg (≈ 605lbs)", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "alt": "Deadlift" },
-    { "title": "Squat", "detail": "205kg (≈ 465lbs)", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "alt": "Squat" },
-    { "title": "OHP (Overhead Press) PR", "detail": "🔥80kg (≈ 185lbs)", "media": "assets/extracurricular/ohp.mp4", "poster": "assets/extracurricular/ohp.jpg", "alt": "Overhead press" },
-    { "wide": true, "title": "1st place 🥇 SNU College of Engineering Student Deadlift Competition, 2024", "media": "assets/extracurricular/deadlift-event.mp4", "poster": "assets/extracurricular/deadlift-event.jpg", "alt": "Deadlift at an outdoor event" }
+    { "col": 1, "title": "Level 2 Sports Instructor, Bodybuilding", "media": "assets/extracurricular/sports-instructor-certificate-v2.jpg", "caption": "Ministry of Culture, Sports and Tourism, Dec. 2023", "alt": "Level 2 bodybuilding sports instructor certificate" },
+    { "col": 2, "title": "CDL (Conventional Deadlift) PR🔥", "detail": "270kg (≈ 605lbs)", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "alt": "Deadlift" },
+    { "col": 3, "title": "Squat", "detail": "205kg (≈ 465lbs)", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "alt": "Squat" },
+    { "col": 1, "title": "OHP (Overhead Press) PR🔥", "detail": "80kg (≈ 185lbs)", "media": "assets/extracurricular/ohp.mp4", "poster": "assets/extracurricular/ohp.jpg", "alt": "Overhead press" },
+    { "col": 2, "title": "1st place 🥇 SNU College of Engineering Student Deadlift Competition, 2024", "media": "assets/extracurricular/deadlift-event.mp4", "poster": "assets/extracurricular/deadlift-event.jpg", "alt": "Deadlift at an outdoor event" },
+    { "col": 3, "title": "Posing practice", "detail": "Side chest", "media": "assets/extracurricular/posing-side-chest.mp4", "poster": "assets/extracurricular/posing-side-chest.jpg", "alt": "Side chest posing practice" }
   ],
   "name": "Sanghyun Cho",
   "initials": "SC",
