@@ -200,15 +200,14 @@
   }
   function renderExtracurricular() {
     const items = Array.isArray(d.extracurricular) ? d.extracurricular : [];
-    const blocks = items.map((x, i) => {
-      const body = /\.mp4$/i.test(x.media)
-        ? `<video autoplay controls muted loop playsinline preload="auto" poster="${safe(x.poster)}" aria-label="${esc(x.alt)}"><source src="${safe(x.media)}" type="video/mp4">Your browser does not support this video.</video>`
-        : `<a href="${safe(x.media)}" target="_blank" rel="noopener noreferrer"><img src="${safe(x.media)}" alt="${esc(x.alt)}" loading="lazy"></a>`;
-      return `<section class="activity" id="activity-${i}"><h2 class="section-heading">${esc(x.title)}</h2>${x.detail ? `<p class="activity-detail">${esc(x.detail)}</p>` : ''}<figure>${body}${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure></section>`;
-    }).join('');
-    main.innerHTML = `<div class="activities"><div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1>${blocks}</div>`;
+    albumList = items.map(x => ({ src: x.media, alt: x.alt, project: x.title, caption: x.detail || x.caption || x.title, video: /\.mp4$/i.test(x.media), gray: true }));
+    const card = (x, i) => `<button class="activity-card" type="button" data-i="${i}" aria-label="Enlarge: ${esc(x.title)}"><span class="activity-thumb">${albumList[i].video ? `<video autoplay muted loop playsinline preload="auto" poster="${safe(x.poster)}" src="${safe(x.media)}"></video>` : `<img class="contain" src="${safe(x.media)}" alt="${esc(x.alt)}">`}</span><strong>${esc(x.title)}</strong>${x.detail ? `<span class="activity-detail">${esc(x.detail)}</span>` : ''}</button>`;
+    // mosaic: narrow column takes items 1 and 4, wide column takes 2 and 3 (repeats every four)
+    const column = narrow => items.map((x, i) => (i % 4 === 0 || i % 4 === 3) === narrow ? card(x, i) : '').join('');
+    main.innerHTML = `<div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1><div class="activity-mosaic"><div>${column(true)}</div><div>${column(false)}</div></div>`;
     main.querySelectorAll('video').forEach(v => { v.muted = true; v.play().catch(() => {}); });
-    index(items.map((x, i) => [`activity-${i}`, x.title]), true);
+    main.querySelectorAll('.activity-card').forEach(c => c.addEventListener('click', () => openAlbum(Number(c.dataset.i))));
+    index([]);
   }
   function renderAlbum() {
     albumList = albumItems();
@@ -246,8 +245,9 @@
     if (!it) return;
     const media = it.video ? `<video src="${safe(it.src)}" autoplay muted loop playsinline controls></video>` : `<img src="${safe(it.src)}" alt="${esc(it.alt)}">`;
     const text = it.caption || it.alt;
-    lb.querySelector(".lb-stage").innerHTML = `${media}<figcaption><span class="lb-count">${lbIndex + 1} / ${albumList.length}</span>${[it.project, text].filter(Boolean).map(esc).join(" — ")}</figcaption>`;
+    lb.querySelector(".lb-stage").innerHTML = `${media}<figcaption><span class="lb-count">${lbIndex + 1} / ${albumList.length}</span>${[it.project, text !== it.project ? text : ""].filter(Boolean).map(esc).join(" — ")}</figcaption>`;
     lb.classList.toggle("single", albumList.length < 2);
+    lb.classList.toggle("gray", !!it.gray);
   }
   function stepAlbum(n) {
     lbIndex = (lbIndex + n + albumList.length) % albumList.length;
