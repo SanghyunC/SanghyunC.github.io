@@ -397,7 +397,22 @@ window.PORTFOLIO = {
           "body": "Developing geometric interlocking mechanisms to study physical aggregation, reconfiguration, and connected three-dimensional structures.",
           "media": "",
           "mediaAlt": "",
-          "caption": ""
+          "caption": "",
+          "fit": true,
+          "gallery": [
+            {
+              "media": "assets/collective-robotics/interlock-spine-module.mp4",
+              "poster": "assets/collective-robotics/interlock-spine-module.jpg",
+              "mediaAlt": "Spine module with adjustable spine orientation",
+              "ratio": 1
+            },
+            {
+              "media": "assets/collective-robotics/interlock-two-modules.mp4",
+              "poster": "assets/collective-robotics/interlock-two-modules.jpg",
+              "mediaAlt": "Two spine modules interlocking",
+              "ratio": 1
+            }
+          ]
         },
         {
           "heading": "MuJoCo simulation",
