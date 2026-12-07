@@ -131,7 +131,7 @@
     return `<p class="sec-link"><a href="${safe(v.link.href)}">${esc(v.link.label || v.link.href)} <span aria-hidden="true">→</span></a></p>`;
   }
   function sectionBlock(v, i) {
-    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${esc(t)}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${sectionLink(v)}</section>`;
+    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${sectionLink(v)}</section>`;
   }
   function storyFigure(f) {
     return `<figure${f.width ? ` style="max-width:${esc(f.width)}"` : ''}><a class="figure-link" href="${safe(f.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(f.alt)}"><img src="${safe(f.src)}" alt="${esc(f.alt)}" loading="lazy" decoding="async"></a><figcaption>${esc(f.caption)}</figcaption></figure>`;
