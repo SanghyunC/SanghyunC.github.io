@@ -380,7 +380,7 @@ window.PORTFOLIO = {
       "sections": [
         {
           "heading": "Research goal",
-          "body": "Advised by Prof. Ho-Young Kim, as part of the **EMERGE (Evolving Morphologies via Embodiment of Reconfigurable GEometries)** project led by **Prof. Daniela Rus (MIT CSAIL)** and **Prof. Kyu-Jin Cho (Seoul National University)**, this research investigates how simple module-level interactions can generate coordinated manipulation and mechanically connected structures.",
+          "body": "Advised by Prof. **Ho-Young Kim**, as part of the **EMERGE (Evolving Morphologies via Embodiment of Reconfigurable GEometries)** project led by Prof. **Daniela Rus** (MIT CSAIL) and Prof. **Kyu-Jin Cho** (Seoul National University), this research investigates how simple module-level interactions can generate coordinated manipulation and mechanically connected structures.",
           "media": "",
           "mediaAlt": "",
           "caption": ""
