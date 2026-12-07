@@ -374,7 +374,7 @@ window.PORTFOLIO = {
       "badge": "Ongoing research",
       "media": "assets/covers/collective-robotics.jpg",
       "poster": "",
-      "mediaAlt": "Collective Robotics and Reconfigurable Systems",
+      "mediaAlt": "Concept illustration of the targeted Collective Robotics and Reconfigurable Systems",
       "mediaLabel": "Collective Robotics and Reconfigurable Systems",
       "mediaHint": "Research image or video to be added",
       "sections": [
