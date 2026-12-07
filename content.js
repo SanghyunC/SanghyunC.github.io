@@ -31,7 +31,7 @@ window.PORTFOLIO = {
     "github": "",
     "linkedin": "https://www.linkedin.com/in/sanghyun-cho-b2b572282"
   },
-  "draft": true,
+  "draft": false,
   "tagline": "Fluid–structure interaction, nonlinear dynamics, and collective robotics.",
   "bio": "I am a master’s student in Mechanical Engineering at Seoul National University, advised by Prof. Ho-Young Kim. My research combines experiments, physical modeling, and computational tools to investigate fluid–structure interaction and collective robotic systems. I received my B.S. in Aerospace Engineering from Seoul National University.",
   "interests": [
