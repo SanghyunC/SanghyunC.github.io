@@ -123,4 +123,4 @@ body.lb-lock{overflow:hidden}
 .profile .email-copy.copied span{display:none}
 .profile .email-copy.copied::after{content:"Copied"}
 
-.activity figure{margin:0;max-width:480px}.activity video,.activity img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:3px}.activity figcaption{color:var(--muted);font-size:12px;margin-top:8px}
+.activities{text-align:center}.activity figure{margin:0 auto;max-width:480px}.activity video,.activity img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:3px}.activity figcaption{color:var(--muted);font-size:12px;margin-top:8px}
