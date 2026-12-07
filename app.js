@@ -204,7 +204,7 @@
       const body = /\.mp4$/i.test(x.media)
         ? `<video autoplay controls muted loop playsinline preload="auto" poster="${safe(x.poster)}" aria-label="${esc(x.alt)}"><source src="${safe(x.media)}" type="video/mp4">Your browser does not support this video.</video>`
         : `<a href="${safe(x.media)}" target="_blank" rel="noopener noreferrer"><img src="${safe(x.media)}" alt="${esc(x.alt)}" loading="lazy"></a>`;
-      return `<section class="activity" id="activity-${i}"><h2 class="section-heading">${esc(x.title)}</h2><figure>${body}${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure></section>`;
+      return `<section class="activity" id="activity-${i}"><h2 class="section-heading">${esc(x.title)}</h2>${x.detail ? `<p class="activity-detail">${esc(x.detail)}</p>` : ''}<figure>${body}${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure></section>`;
     }).join('');
     main.innerHTML = `<div class="activities"><div class="eyebrow">Beyond research</div><h1>Extracurricular Activities</h1>${blocks}</div>`;
     main.querySelectorAll('video').forEach(v => { v.muted = true; v.play().catch(() => {}); });

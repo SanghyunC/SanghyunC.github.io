@@ -8,8 +8,8 @@ window.PORTFOLIO = {
   "album": [],
   "extracurricular": [
     { "title": "Level 2 Sports Instructor, Bodybuilding", "media": "assets/extracurricular/sports-instructor-certificate-v2.jpg", "caption": "Ministry of Culture, Sports and Tourism, Dec. 2023", "alt": "Level 2 bodybuilding sports instructor certificate" },
-    { "title": "CDL (Conventional Deadlift) PR 🔥270kg (≈ 605lbs)", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "alt": "Deadlift" },
-    { "title": "Squat 205kg (≈ 465lbs)", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "alt": "Squat" },
+    { "title": "CDL (Conventional Deadlift) PR", "detail": "🔥270kg (≈ 605lbs)", "media": "assets/extracurricular/deadlift-gym.mp4", "poster": "assets/extracurricular/deadlift-gym.jpg", "alt": "Deadlift" },
+    { "title": "Squat", "detail": "205kg (≈ 465lbs)", "media": "assets/extracurricular/squat-gym.mp4", "poster": "assets/extracurricular/squat-gym.jpg", "alt": "Squat" },
     { "title": "1st place 🥇 SNU College of Engineering Student Deadlift Competition, 2024", "media": "assets/extracurricular/deadlift-event.mp4", "poster": "assets/extracurricular/deadlift-event.jpg", "alt": "Deadlift at an outdoor event" }
   ],
   "name": "Sanghyun Cho",
