@@ -24,7 +24,7 @@ window.PORTFOLIO = {
   "advisor": "Prof. Ho-Young Kim",
   "location": "Seoul, South Korea",
   "email": "petercho7@snu.ac.kr",
-  "portrait": "",
+  "portrait": "assets/portrait.jpg",
   "cv": "assets/Sanghyun_Cho_CV.pdf",
   "links": {
     "scholar": "",
