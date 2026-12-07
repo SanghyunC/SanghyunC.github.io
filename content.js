@@ -372,7 +372,7 @@ window.PORTFOLIO = {
       "period": "",
       "role": "Graduate Researcher",
       "badge": "Ongoing research",
-      "media": "",
+      "media": "assets/covers/collective-robotics.jpg",
       "poster": "",
       "mediaAlt": "Collective Robotics and Reconfigurable Systems",
       "mediaLabel": "Collective Robotics and Reconfigurable Systems",
