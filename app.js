@@ -88,7 +88,7 @@
     const picks = ['deadlift-gym', 'squat-gym', 'ohp'];
     const items = picks.map(n => (d.extracurricular || []).find(x => x.media.endsWith(`/${n}.mp4`))).filter(Boolean);
     if (!items.length) return '';
-    return `<section id="workout"><div class="section-title-row"><h2 class="section-heading">Workout</h2><a href="#extracurricular" class="text-link">View more →</a></div><div class="workout-grid">${items.map(x => `<figure><video autoplay muted loop playsinline preload="auto" poster="${safe(x.poster)}" src="${safe(x.media)}" aria-label="${esc(x.alt)}" style="object-position:${esc(x.focus || '50% 50%')}"></video><figcaption><strong>${esc(x.title)}</strong><span>${esc(x.detail || '')}</span></figcaption></figure>`).join('')}</div></section>`;
+    return `<section id="activities"><h2 class="section-heading">Extracurricular Activities</h2><div class="subsection-title-row"><h3>Workout</h3><a href="#extracurricular" class="text-link">View more →</a></div><div class="workout-grid">${items.map(x => `<figure><video autoplay muted loop playsinline preload="auto" poster="${safe(x.poster)}" src="${safe(x.media)}" aria-label="${esc(x.alt)}" style="object-position:${esc(x.focus || '50% 50%')}"></video><figcaption><strong>${esc(x.title)}</strong><span>${esc(x.detail || '')}</span></figcaption></figure>`).join('')}</div></section>`;
   }
   function education() {
     return d.education.map(e => `<div class="education"><div><strong>${esc(e.degree)}</strong><p>${esc(e.institution)}</p>${e.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</div><span class="record-period">${esc(e.period)}</span></div>`).join('');
@@ -99,7 +99,7 @@
   function renderAbout() {
     const featured = d.featured.map(id=>d.projects.find(p=>p.id===id)).filter(Boolean);
     main.innerHTML = `<div class="eyebrow">Mechanical engineering · Seoul National University</div><h1>${esc(d.name)}</h1><p class="intro">${esc(d.tagline)}</p><p class="bio">${esc(d.bio)}</p>${actions()}${draft()}<section id="selected-work"><div class="section-title-row"><h2 class="section-heading">Selected work</h2><a href="#research" class="text-link">All research →</a></div><div class="projects featured-projects">${featured.map(projectCard).join('')}</div></section><section id="education"><h2 class="section-heading">Education</h2>${education()}</section>${workout()}<section id="interests"><h2 class="section-heading">Research interests</h2>${tags(d.interests)}</section><section id="contact"><h2 class="section-heading">Contact</h2><p class="prose"><a href="mailto:${esc(d.email)}">${esc(d.email)}</a><br>${labLink()}<br>${esc(d.university)} · ${esc(d.location)}</p></section>`;
-    index([['selected-work','Selected work'],['education','Education'],['workout','Workout'],['interests','Research interests'],['contact','Contact']],true);
+    index([['selected-work','Selected work'],['education','Education'],['activities','Extracurricular Activities'],['interests','Research interests'],['contact','Contact']],true);
   }
   function publicationList(items) {
     return `<ol class="pub-list">${items.map(p => `<li>${safe(p.url) ? `<a href="${safe(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)} ↗</a>` : `<strong>${esc(p.title)}</strong>`}<br>${esc(p.authors).replace('Sanghyun Cho','<strong>Sanghyun Cho</strong>')}<br><em>${esc(p.venue).replace(/\(([^)]*)\)/g,'</em>($1)<em>')}</em>${p.year ? `, ${esc(p.year)}` : ''}${p.status ? `<br><span class="publication-status">${esc(p.status)}</span>` : ''}</li>`).join('')}</ol>`;
