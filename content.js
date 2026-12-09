@@ -285,17 +285,28 @@ window.PORTFOLIO = {
         {
           "heading": "High-speed imaging & shape tracking",
           "body": "Established repeatable tracking conditions through pilot testing, fluorescent coating, controlled illumination, and high-speed imaging. Developed MATLAB- and Python-based workflows for profile extraction, motion reconstruction, and visualization.\n\nIn each run, the fluorescent ribbon is lit with ultraviolet light and filmed at 1,000 frames per second, and its centerline is extracted from every frame. These centerlines are the input to every analysis below.",
-          "media": "",
-          "gallery": [
+          "media": "assets/hanging-ribbon/experiment-setup.png",
+          "mediaAlt": "Schematic of the experiment with the vertical wind tunnel, UV light, fluorescent ribbon, fan and high-speed camera",
+          "caption": "Experimental setup with the vertical wind tunnel, the UV-lit fluorescent ribbon and the high-speed camera.",
+          "width": "520px",
+          "parts": [
             {
-              "media": "assets/flutter_luminescence.MOV",
-              "mediaAlt": "High-speed video of the luminescent ribbon during tip flutter",
-              "caption": "Luminescence tracking of ribbon flutter"
-            },
-            {
-              "media": "assets/flutter_line.mov",
-              "mediaAlt": "Ribbon shape extracted from the high-speed video",
-              "caption": "Ribbon tracking result"
+              "fit": true,
+              "width": "720px",
+              "gallery": [
+                {
+                  "media": "assets/hanging-ribbon/experiment-video.mp4",
+                  "ratio": 1.054,
+                  "mediaAlt": "High-speed video of the fluorescent ribbon under UV light, slowed to one tenth of real time",
+                  "caption": "Experiment video of the UV-lit ribbon (0.1× real time)."
+                },
+                {
+                  "media": "assets/hanging-ribbon/extracted-centerline.mp4",
+                  "ratio": 1.054,
+                  "mediaAlt": "Centerline of the ribbon extracted from each video frame",
+                  "caption": "Centerline extracted from each frame."
+                }
+              ]
             }
           ]
         },
