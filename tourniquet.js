@@ -53,17 +53,21 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Device Development",
+          "heading": "Developed a Snap-Through Prototype",
           "paragraphs": [
-            "I contributed to the development of the rapid-application tourniquet incorporating the snap-through mechanism."
+            "I contributed to the development of a one-handed tourniquet that uses a snap-through mechanism to wrap quickly."
           ]
         },
         {
           "type": "subsection",
-          "heading": "Experimental Setups and Data Collection",
+          "heading": "Measured a 3.8 s Mean Application Time",
           "paragraphs": [
-            "I designed experimental setups, conducted experiments, and collected performance data. The prototype design and combined results presented on this page are the work of the team."
+            "I built the test setups and timed applications against Israeli and compression bandages. The prototype averaged 3.8 s in the comparison with users who had no prior experience."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The prototype design and preliminary results reflect the team’s combined work."
         }
       ]
     },
