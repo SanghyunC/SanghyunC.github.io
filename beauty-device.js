@@ -66,16 +66,6 @@
         {
           "type": "paragraph",
           "text": "Course Grade · A+"
-        },
-        {
-          "type": "subsection",
-          "heading": "Working Mock-Up and Measured Suction Response",
-          "text": "The team built a working mock-up and recorded time-varying deformation under suction. The project documented the measured response traces and fitted curves."
-        },
-        {
-          "type": "subsection",
-          "heading": "Regime Maps and Three Interchangeable Tip Sizes",
-          "text": "The team produced body-region regime maps and designed three interchangeable tip sizes. The final presentation showed a proposed interface for recommending one of five RF and HVP output stages."
         }
       ]
     },
