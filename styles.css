@@ -178,7 +178,7 @@ main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-cont
   font-size: 13px;
 }
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div,
-main .case-study #results > h2 + .story-subsection {
+main .case-study #results > .story-subsection:first-of-type {
   padding: clamp(16px, 3vw, 24px);
   background: #143e4b;
   border-left: 5px solid #69cfcd;
@@ -186,13 +186,13 @@ main .case-study #results > h2 + .story-subsection {
   box-shadow: 0 4px 14px rgba(16, 60, 73, .14);
 }
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > h3,
-main .case-study #results > h2 + .story-subsection > h3 {
+main .case-study #results > .story-subsection:first-of-type > h3 {
   margin: 0 0 9px;
   color: #fff;
   font: 700 clamp(18px, 2vw, 23px)/1.28 var(--sans);
 }
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > p,
-main .case-study #results > h2 + .story-subsection > p {
+main .case-study #results > .story-subsection:first-of-type > p {
   margin: 0;
   color: #e4f2f4;
   font-size: 14px;
@@ -200,4 +200,16 @@ main .case-study #results > h2 + .story-subsection > p {
 }
 @media (max-width: 600px) {
   main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > div { flex-basis: 100%; }
+}
+
+main section:is(#bd-results, #sm-results) > h2 + p,
+main .case-study #results > h2 + p {
+  margin: 0;
+  padding: 4px 0 4px 12px;
+  border-left: 3px solid var(--accent);
+  color: #123c49;
+  font: 700 16px/1.35 var(--sans);
+}
+main .case-study #results > h2 + p {
+  margin-bottom: 14px;
 }
