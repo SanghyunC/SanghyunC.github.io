@@ -41,17 +41,17 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Mathematical Analysis",
-          "text": "I analyzed the mathematical foundations of KZG commitments and their connection to EIP-4844. My contribution focused on explaining polynomial evaluations and the commitment mechanism in the team’s technical article."
+          "heading": "Analyzed KZG for EIP-4844",
+          "text": "I analyzed the mathematics of KZG polynomial commitments and how Ethereum’s Proto-Danksharding uses them."
         },
         {
           "type": "subsection",
-          "heading": "Technical Communication",
-          "text": "I contributed mathematical explanations within a four-member course team. The published tutorial combines that explanation with the team’s practical transaction walkthrough."
+          "heading": "Wrote the Tutorial’s Math Explanations",
+          "text": "I wrote the explanations of polynomial evaluation and the commitment mechanism for our four-member team’s published tutorial."
         },
         {
           "type": "paragraph",
-          "text": "The project brought together abstract algebra, protocol reading, and developer-facing communication. The implementation and published article reflect the group’s combined work."
+          "text": "The tutorial pairs the mathematical explanation with the team’s practical transaction walkthrough."
         }
       ]
     },
