@@ -67,7 +67,8 @@
           "type": "subsection",
           "heading": [
             {"text":"4th","bold":true},
-            {"text":" out of 60 Teams (total prize pool: "},
+            {"text":" out of 60 Teams","smaller":true},
+            {"text":" (total prize pool: "},
             {"text":"$30K","bold":true},
             {"text":")"},
             {"text":" · Bronze Prize","bold":true}
@@ -374,7 +375,7 @@
     if (b.type === 'paragraph') return `<p>${esc(b.text)}</p>`;
     if (b.type === 'subsection') {
       const heading = Array.isArray(b.heading)
-        ? b.heading.map(part => part.bold ? esc(part.text) : `<span style="font-weight:400">${esc(part.text)}</span>`).join('')
+        ? b.heading.map(part => part.bold ? esc(part.text) : `<span style="font-weight:400${part.smaller ? ';font-size:calc(1em - 2pt)' : ''}">${esc(part.text)}</span>`).join('')
         : esc(b.heading);
       return `<div class="fi-subsection"><h3>${heading}</h3><p>${esc(b.text)}</p></div>`;
     }
