@@ -4,6 +4,7 @@
   const main = document.getElementById('main');
   new MutationObserver(() => main.querySelectorAll("video[autoplay]").forEach(v => { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); })).observe(main, {childList: true, subtree: true});
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const rich = value => esc(value).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>').replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
   const safe = url => {
     if (!url || /^(?:javascript|data|vbscript):/i.test(url) || /^\/\//.test(url)) return '';
     return esc(url);
@@ -112,14 +113,15 @@
     main.innerHTML = `<div class="eyebrow">Experience &amp; education</div><h1>Curriculum Vitae</h1><div class="page-actions"><a href="${safe(d.cv)}" download>Download CV ↓</a></div><div class="cv-viewer"><iframe src="${safe(d.cv)}#toolbar=0&navpanes=0&scrollbar=1&view=FitH" title="Curriculum Vitae (PDF)"></iframe></div>`;
   }
   function sectionMedia(v) {
-    if (Array.isArray(v.gallery) && v.gallery.length) return `<div class="section-gallery${v.stack ? " stack" : ""}${v.fit ? " fit" : ""}">${v.gallery.map(g => sectionMedia(Object.assign({heading: v.heading}, g))).join('')}</div>`;
+    if (Array.isArray(v.gallery) && v.gallery.length) return `<div class="section-gallery${v.stack ? " stack" : ""}${v.fit ? " fit" : ""}"${v.width ? ` style="max-width:${esc(v.width)};margin-left:auto;margin-right:auto"` : ''}>${v.gallery.map(g => sectionMedia(Object.assign({heading: v.heading}, g))).join('')}</div>`;
     const src = safe(v.media);
     if (!src) return v.text ? `<figure class="section-media section-text"><p>${esc(v.text)}</p></figure>` : '';
     const alt = esc(v.mediaAlt || v.heading);
     const body = /\.(mp4|webm|ogv|mov)(?:\?.*)?$/i.test(v.media)
       ? `<video autoplay muted loop playsinline ${v.controls ? 'controls ' : ''}preload="auto" ${v.poster ? `poster="${safe(v.poster)}"` : ''} aria-label="${alt}"><source src="${src}">Your browser does not support this video.</video>`
       : `<img src="${src}" alt="${alt}" loading="lazy">`;
-    return `<figure class="section-media"${v.ratio ? ` style="flex:${Number(v.ratio)} 1 0"` : ''}>${body}${v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : ''}</figure>`;
+    const style = [v.ratio ? `flex:${Number(v.ratio)} 1 0` : '', v.width ? `max-width:${esc(v.width)};margin-left:auto;margin-right:auto` : ''].filter(Boolean).join(';');
+    return `<figure class="section-media"${style ? ` style="${style}"` : ''}>${body}${v.caption ? `<figcaption>${rich(v.caption)}</figcaption>` : ''}</figure>`;
   }
   function citeHtml(c) {
     const s = String(c || "");
@@ -137,7 +139,7 @@
     return `<p class="sec-link"><a href="${safe(v.link.href)}">${esc(v.link.label || v.link.href)} <span aria-hidden="true">→</span></a></p>`;
   }
   function sectionBlock(v, i) {
-    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${sectionLink(v)}</section>`;
+    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${rich(t)}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${sectionLink(v)}</section>`;
   }
   function storyFigure(f) {
     return `<figure${f.width ? ` style="max-width:${esc(f.width)}"` : ''}><a class="figure-link" href="${safe(f.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(f.alt)}"><img src="${safe(f.src)}" alt="${esc(f.alt)}" loading="lazy" decoding="async"></a><figcaption>${esc(f.caption)}</figcaption></figure>`;

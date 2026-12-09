@@ -225,17 +225,31 @@ window.PORTFOLIO = {
       "sections": [
         {
           "heading": "What is tip flutter?",
-          "body": "Tip flutter is the self-sustained flapping of the free end of a slender, flexible structure in a flow, such as a flag or a ribbon hanging in an air stream. Rather than the whole body oscillating, the motion is concentrated in a finite active length near the free end, while the upper part stays nearly still. In a long hanging ribbon, this tip motion can look highly irregular even close to onset, which raises the question of how such broadband irregularity arises.",
-          "media": "",
-          "mediaAlt": "",
-          "caption": ""
+          "body": "Tip flutter is the self-sustained flapping of the free end of a slender, flexible structure in a flow, such as a flag or a ribbon hanging in an air stream. Rather than the whole body oscillating, the motion is concentrated in a finite active length near the free end, while the upper part stays nearly still. In a long hanging ribbon, this tip motion can look highly irregular even close to onset, which raises the question of how such broadband irregularity arises.\n\nFlag flutter is a classical problem of fluid–structure interaction. As the flow speed U rises, a flag passes from a stable, straight state to periodic (regular) flutter and then to chaotic flutter. Earlier studies organized these regimes on maps that assume the whole flag takes part in the motion.\n\nA long hanging ribbon does not follow this picture. Its own weight creates a tension that is largest at the clamped top and falls to zero at the free end, which keeps the upper part nearly straight. Balancing bending stiffness against this tension gives the elasto-gravity length ζ = (B/ρ_{s}hgw)^{1/3}, where B is the bending stiffness of the ribbon, ρ_{s} its density, h its thickness, w its width, and g the gravitational acceleration. When ζ ≥ L, with L the ribbon length, the whole ribbon flutters (global flutter). When ζ < L, the fluttering region shrinks to a length set by ζ near the free end, and this is tip flutter.",
+          "width": "600px",
+          "fit": true,
+          "gallery": [
+            {
+              "media": "assets/hanging-ribbon/global-flutter.mp4",
+              "ratio": 0.574,
+              "mediaAlt": "High-speed video of global flutter, in which the whole ribbon flaps",
+              "caption": "Global flutter (ζ ≥ L). The whole ribbon takes part, U = 9.4 m/s."
+            },
+            {
+              "media": "assets/hanging-ribbon/tip-flutter-onset.mp4",
+              "ratio": 0.622,
+              "mediaAlt": "Fluorescent ribbon showing tip flutter confined near the free end",
+              "caption": "Tip flutter (ζ < L). Only the free end moves, at onset U = 2.8 m/s."
+            }
+          ]
         },
         {
           "heading": "Research focus",
-          "body": "Investigate flutter dynamics in a long hanging ribbon by combining wind-tunnel experiments, motion reconstruction, and physical modeling.",
-          "media": "",
-          "mediaAlt": "",
-          "caption": ""
+          "body": "Investigate flutter dynamics in a long hanging ribbon by combining wind-tunnel experiments, motion reconstruction, and physical modeling.\n\nTip flutter behaves unusually already at onset. Instead of the periodic limit cycle expected at a flutter threshold, the tip moves in a broadband, aperiodic way. Its phase portrait is irregular, and its trajectory resembles that of chaotic flutter. This observation raises three questions.\n\n**1.** What sets the spatial extent of the active region?\n\n**2.** Does the irregular signal at onset reflect nonlinear chaos, or can it arise from linear dynamics?\n\n**3.** Despite its localization, does tip flutter belong to the same flutter regime as global flutter?",
+          "media": "assets/hanging-ribbon/onset-signal.png",
+          "mediaAlt": "Four panels of the tip motion at onset: ribbon profiles, phase portrait, tip trajectory and tip displacement over time",
+          "caption": "Tip motion at onset (U = 2.8 m/s). (a) Ribbon profiles, (b) phase portrait of the tip, (c) tip trajectory, (d) lateral tip displacement over time.",
+          "width": "600px"
         },
         {
           "heading": "Wind-tunnel setup",
@@ -261,7 +275,7 @@ window.PORTFOLIO = {
         },
         {
           "heading": "High-speed imaging & shape tracking",
-          "body": "Established repeatable tracking conditions through pilot testing, fluorescent coating, controlled illumination, and high-speed imaging. Developed MATLAB- and Python-based workflows for profile extraction, motion reconstruction, and visualization.",
+          "body": "Established repeatable tracking conditions through pilot testing, fluorescent coating, controlled illumination, and high-speed imaging. Developed MATLAB- and Python-based workflows for profile extraction, motion reconstruction, and visualization.\n\nIn each run, the fluorescent ribbon is lit with ultraviolet light and filmed at 1,000 frames per second, and its centerline is extracted from every frame. These centerlines are the input to every analysis below.",
           "media": "",
           "gallery": [
             {
@@ -278,19 +292,98 @@ window.PORTFOLIO = {
         },
         {
           "heading": "Physical scaling & reduced-order model",
-          "body": "Derived physical scaling relations and developed a reduced-order aeroelastic model. Validated theoretical predictions against experimental data.",
+          "body": "Derived physical scaling relations and developed a reduced-order aeroelastic model. Validated theoretical predictions against experimental data.\n\nThe model treats the ribbon as a linear elastic beam under gravity-induced tension, driven by a quasi-steady aerodynamic load that keeps the added mass of the air. Projected onto gravity-loaded cantilever modes, it gives the critical aeroelastic mode at the measured onset, which is compared with experiment below.\n\nTo see the time signal this structure produces, the same equation was projected onto clamped–free cantilever modes, and the tip motion was rebuilt from twelve eigenbranches with their growth and decay rates set to zero. Although the model is entirely linear, the resulting tip signal is irregular and broadband. Several branches with different frequencies carry comparable energy (normalized evenness 0.91) and beat against one another at the tip.",
           "media": "",
+          "fit": true,
           "gallery": [
             {
               "media": "assets/Flag_W40_h12_L200_U2.110.mp4",
-              "mediaAlt": "Experimental video of ribbon flutter",
-              "caption": "Experimental result"
+              "ratio": 0.715,
+              "mediaAlt": "Animation of the reduced-order model showing the ribbon shape at onset",
+              "caption": "Reduced-order model at onset (L = 200 mm, w = 40 mm, h = 12 μm, U = 2.1 m/s)."
             },
             {
-              "media": "",
-              "text": "Simulation result obtained using the reduced-order model"
+              "media": "assets/hanging-ribbon/model-tip-signal.png",
+              "ratio": 1.087,
+              "mediaAlt": "Model tip displacement and modal coefficients over dimensionless time",
+              "caption": "Model output over dimensionless time τ. (a) Tip displacement η at the free end (s = 1), with η the lateral displacement scaled by L. (b) Modal coefficients q_{k}."
             }
           ]
+        },
+        {
+          "heading": "Gravity sets the active length",
+          "body": "The Greenhill number Gr = ρ_{s}hwgL^{3}/B compares the weight of the ribbon with its bending stiffness. Since ζ/L = Gr^{−1/3}, the elasto-gravity argument predicts that the active region shrinks as Gr^{−1/3}. The active-region extents measured for 21 ribbon configurations follow this scaling with a prefactor of about 3.1. The size of the fluttering region is therefore set by gravity rather than by the total length of the ribbon.",
+          "media": "assets/hanging-ribbon/active-length-scaling.png",
+          "mediaAlt": "Log-log plot of the measured active length against the Greenhill number with a minus one-third power law",
+          "caption": "Measured extent of the active region, ζ/L, against Gr for 21 ribbons (bars show the measured range). Dashed line, ζ/L ≈ 3.1 Gr^{−1/3}.",
+          "width": "620px"
+        },
+        {
+          "heading": "Multimode structure at onset",
+          "body": "For a representative PET ribbon (L = 200 mm, w = 40 mm, h = 12 μm) at its onset speed of 2.1 m/s, each measured centerline was projected onto the same gravity-loaded modes used for the critical eigenvector of the model. In both cases the energy is spread over several modes instead of sitting in one. The effective number of modes, N_{eff} = 1/Σp_{j}^{2} with p_{j} the normalized participation of mode j, is 6.53 in the experiment and 3.61 in the model. Eight and five modes, respectively, are needed to reach 95% of the modal energy, and the two distributions correlate with a coefficient of 0.83.\n\nThe RMS amplitude along the ribbon shows where this motion is concentrated. With the position y measured from the clamp (y/L = 1 at the free end), the RMS distance of the motion from the free end, ℓ_{p}, is 0.12L in the experiment and 0.05L in the model, and the energy centroid sits at y/L = 0.87 and 0.96. The model thus reproduces the tip-localized, multimodal structure of the onset state.",
+          "width": "720px",
+          "fit": true,
+          "gallery": [
+            {
+              "media": "assets/hanging-ribbon/modal-participation.png",
+              "ratio": 1.1,
+              "mediaAlt": "Modal participation against mode index for experiment and model",
+              "caption": "Modal participation p_{j} against mode index j."
+            },
+            {
+              "media": "assets/hanging-ribbon/rms-envelope.png",
+              "ratio": 1.1,
+              "mediaAlt": "RMS lateral amplitude along the ribbon for experiment and model",
+              "caption": "Time-RMS lateral amplitude x/L along the ribbon, y/L."
+            }
+          ]
+        },
+        {
+          "heading": "Modal diagnostics of the experiment",
+          "body": "Two data-driven decompositions of the measured centerlines point the same way. Dynamic mode decomposition (DMD) fits a linear map between consecutive snapshots, recorded at 1,000 fps with the mean removed and a 2 Hz high-pass filter applied. Several complex-conjugate eigenvalue pairs lie close to the unit circle. These are oscillatory components that barely grow or decay over the measurement window, rather than one dominant unstable mode. The singular value decomposition (SVD) of the same snapshot matrix agrees, with an energy spectrum that decays gradually instead of collapsing onto one or two spatial modes.",
+          "width": "720px",
+          "fit": true,
+          "gallery": [
+            {
+              "media": "assets/hanging-ribbon/dmd-eigenvalues.png",
+              "ratio": 0.974,
+              "mediaAlt": "DMD eigenvalues in the complex plane clustered near the unit circle",
+              "caption": "DMD eigenvalues λ in the complex plane. The dashed unit circle, |λ| = 1, marks neither growth nor decay per frame (Δt = 1 ms)."
+            },
+            {
+              "media": "assets/hanging-ribbon/svd-spectrum.png",
+              "ratio": 1.023,
+              "mediaAlt": "SVD energy spectrum decaying gradually with mode index",
+              "caption": "Relative energy σ_{j}^{2}/Σ_{k}σ_{k}^{2} of each spatial mode j (log scale)."
+            }
+          ]
+        },
+        {
+          "heading": "Pseudochaos, not chaos",
+          "body": "A positive largest Lyapunov exponent (LLE), the rate at which nearby trajectories separate, usually signals chaos, but a noisy linear signal can produce one too. Each LLE was therefore tested against 1,000 IAAFT surrogates. These keep the power spectrum and amplitude distribution of the measured signal but randomize its Fourier phases, so they represent a linear stochastic process. If the LLE of the data exceeds the 95th percentile of the surrogates, this null hypothesis is rejected.\n\nPOD ranks 3–12 were tested, leaving out the dominant flapping pair (ranks 1–2). At the tip-flutter onset (U = 2.1 m/s), all ten LLE values stay below the surrogate threshold, so the linear-stochastic null cannot be rejected. At U = 2.3 m/s, seven of the ten exceed it, and nonlinear dynamics appear.\n\nThe onset of tip flutter is therefore **pseudochaotic**. It looks irregular and broadband, yet the irregularity comes from several linear modes beating together rather than from nonlinear deterministic chaos.",
+          "width": "720px",
+          "fit": true,
+          "gallery": [
+            {
+              "media": "assets/hanging-ribbon/surrogate-onset.png",
+              "ratio": 1.053,
+              "mediaAlt": "LLE of POD ranks 3 to 12 at onset, all below the surrogate 95th percentile",
+              "caption": "Tip-flutter onset, U = 2.1 m/s. All 10 POD ranks fall below the surrogate 95% band."
+            },
+            {
+              "media": "assets/hanging-ribbon/surrogate-chaotic.png",
+              "ratio": 1.054,
+              "mediaAlt": "LLE of POD ranks 3 to 12 at 2.3 m/s, seven above the surrogate 95th percentile",
+              "caption": "Chaotic flutter, U = 2.3 m/s. Seven of the 10 ranks (×) lie above the band."
+            }
+          ]
+        },
+        {
+          "heading": "One regular-flutter family",
+          "body": "Flutter regimes are usually mapped with the reduced velocity U* = U(ρ_{s}hwL^{2}/B)^{1/2}, which compares the flow speed with the bending-wave speed, against the mass ratio μ = ρ_{f}L/ρ_{s}h, which compares the fluid mass with the ribbon mass per unit area (ρ_{f} is the air density). On this map, tip flutter spans a far wider range than global flutter, and the two look like separate regimes.\n\nBoth parameters, however, are built on the total length L, while only the participating length ℓ_{p} is active. This length is of order L for global flutter and of order ζ for tip flutter, so U* should grow as Gr^{1/3} in the tip-flutter limit. Plotted against Gr, 373 regular-flutter data points, 34 of them from this work, collapse onto a single curve, U* ≈ 7.3(1 + Gr)^{1/3}. Tip flutter and global flutter are the localized and extended limits of one regular-flutter family, not separate instabilities.",
+          "media": "assets/hanging-ribbon/regime-map.png",
+          "mediaAlt": "Regime maps of flutter data in the conventional U-star versus mu plane and collapsed in the U-star versus Gr plane",
+          "caption": "Conventional U*–μ map (left), with tip flutter (ζ < L) in red and global flutter (ζ ≥ L) in blue, and the same kind of data against Gr (right). Filled circles are from this work, open symbols from the literature, and the line is U* ≈ 7.3(1 + Gr)^{1/3}."
         },
         {
           "heading": "Research output",
@@ -359,6 +452,10 @@ window.PORTFOLIO = {
         {
           "value": "3",
           "label": "Conference presentations · 2 oral"
+        },
+        {
+          "value": "373",
+          "label": "Flutter data points on one scaling curve · 34 from this work"
         }
       ]
     },
