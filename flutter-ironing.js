@@ -65,8 +65,14 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "4th out of 60 Teams · Bronze Prize",
-          "text": "Team Ironing Man competed in a field of faculty and graduate student teams at the 4th KSME–LG Electronics Future Home Tech Challenge. The competition had a total prize pool of $30K."
+          "heading": [
+            {"text":"4th","bold":true},
+            {"text":" out of 60 Teams (total prize pool: "},
+            {"text":"$30K","bold":true},
+            {"text":")"},
+            {"text":" · Bronze Prize","bold":true}
+          ],
+          "text": "Team Ironing Man competed in a field of faculty and graduate student teams at the 4th KSME–LG Electronics Future Home Tech Challenge."
         }
       ]
     },
@@ -366,7 +372,12 @@
   function block(b) {
     if (b.type === 'info') return `<ul style="margin:14px 0 22px;padding-left:18px;color:#626e78">${b.items.map(i=>`<li><strong>${esc(i[0])}:</strong> ${esc(i[1])}</li>`).join('')}</ul>`;
     if (b.type === 'paragraph') return `<p>${esc(b.text)}</p>`;
-    if (b.type === 'subsection') return `<div class="fi-subsection"><h3>${esc(b.heading)}</h3><p>${esc(b.text)}</p></div>`;
+    if (b.type === 'subsection') {
+      const heading = Array.isArray(b.heading)
+        ? b.heading.map(part => part.bold ? esc(part.text) : `<span style="font-weight:400">${esc(part.text)}</span>`).join('')
+        : esc(b.heading);
+      return `<div class="fi-subsection"><h3>${heading}</h3><p>${esc(b.text)}</p></div>`;
+    }
     if (b.type === 'figure') return `<figure>${image(b)}<figcaption>${esc(b.caption)}</figcaption></figure>`;
     if (b.type === 'video') return video(b);
     if (b.type === 'video-gallery') return `<div class="fi-video-group"><div class="fi-video-grid">${b.items.map(v=>`<div><h4>${esc(v.label)}</h4>${video(v)}</div>`).join('')}</div><p class="fi-caption">${esc(b.caption)}</p></div>`;
