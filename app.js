@@ -117,7 +117,7 @@
     if (!src) return v.text ? `<figure class="section-media section-text"><p>${esc(v.text)}</p></figure>` : '';
     const alt = esc(v.mediaAlt || v.heading);
     const body = /\.(mp4|webm|ogv|mov)(?:\?.*)?$/i.test(v.media)
-      ? `<video autoplay muted loop playsinline preload="auto" ${v.poster ? `poster="${safe(v.poster)}"` : ''} aria-label="${alt}"><source src="${src}">Your browser does not support this video.</video>`
+      ? `<video autoplay muted loop playsinline ${v.controls ? 'controls ' : ''}preload="auto" ${v.poster ? `poster="${safe(v.poster)}"` : ''} aria-label="${alt}"><source src="${src}">Your browser does not support this video.</video>`
       : `<img src="${src}" alt="${alt}" loading="lazy">`;
     return `<figure class="section-media"${v.ratio ? ` style="flex:${Number(v.ratio)} 1 0"` : ''}>${body}${v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : ''}</figure>`;
   }

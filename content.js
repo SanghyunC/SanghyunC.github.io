@@ -403,12 +403,14 @@ window.PORTFOLIO = {
             {
               "media": "assets/collective-robotics/interlock-spine-module.mp4",
               "poster": "assets/collective-robotics/interlock-spine-module.jpg",
+              "controls": true,
               "mediaAlt": "Spine module with adjustable spine orientation",
               "ratio": 1
             },
             {
               "media": "assets/collective-robotics/interlock-two-modules.mp4",
               "poster": "assets/collective-robotics/interlock-two-modules.jpg",
+              "controls": true,
               "mediaAlt": "Two spine modules interlocking",
               "ratio": 1
             }
