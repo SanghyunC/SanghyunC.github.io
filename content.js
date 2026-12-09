@@ -277,21 +277,18 @@ window.PORTFOLIO = {
           "width": "520px",
           "parts": [
             {
-              "media": "assets/hanging-ribbon/experiment-extraction.mp4",
-              "width": "720px",
-              "mediaAlt": "High-speed experiment video of the UV-lit ribbon next to the centerline extracted from it, playing in step"
-            },
-            {
+              "fit": true,
               "gallery": [
                 {
-                  "media": "assets/flutter_luminescence.mp4",
-                  "mediaAlt": "High-speed video of the luminescent ribbon during tip flutter",
-                  "caption": "Luminescence tracking of ribbon flutter"
+                  "media": "assets/hanging-ribbon/experiment-extraction.mp4",
+                  "ratio": 2.229,
+                  "mediaAlt": "High-speed experiment video of the UV-lit ribbon next to the centerline extracted from it, playing in step"
                 },
                 {
                   "media": "assets/flutter_line.mov",
                   "mediaAlt": "Ribbon shape extracted from the high-speed video",
-                  "caption": "Ribbon tracking result"
+                  "caption": "Ribbon tracking result",
+                  "ratio": 0.667
                 }
               ]
             }
