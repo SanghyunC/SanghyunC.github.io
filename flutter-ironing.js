@@ -55,7 +55,18 @@
         },
         {
           "type": "paragraph",
-          "text": "Team Ironing Man won the Bronze Prize at the 4th KSME–LG Electronics Future Home Tech Challenge. The modeling, experimental results, and designs were team outputs."
+          "text": "The modeling, experimental results, and designs were team outputs."
+        }
+      ]
+    },
+    {
+      "id": "fi-results",
+      "heading": "Results",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "4th out of 60 Teams · Bronze Prize",
+          "text": "Team Ironing Man competed in a field of faculty and graduate student teams at the 4th KSME–LG Electronics Future Home Tech Challenge. The competition had a total prize pool of $30K."
         }
       ]
     },
