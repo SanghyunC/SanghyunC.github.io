@@ -132,3 +132,4 @@ body.lb-lock{overflow:hidden}
 @media(max-width:600px){.workout-grid{gap:8px}.workout-grid strong{font-size:11px}.workout-grid span{display:block;font-size:10px}}
 
 .detail-block sup,.detail-block sub{font-size:.72em;line-height:0}
+.detail-block .section-media+p,.detail-block .section-gallery+p{margin-top:18px}

@@ -139,7 +139,7 @@
     return `<p class="sec-link"><a href="${safe(v.link.href)}">${esc(v.link.label || v.link.href)} <span aria-hidden="true">→</span></a></p>`;
   }
   function sectionBlock(v, i) {
-    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${rich(t)}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${sectionLink(v)}</section>`;
+    return `<section class="detail-block" id="detail-${i}"><h2>${esc(v.heading)}</h2>${v.body ? v.body.split("\n\n").map(t => `<p>${rich(t)}</p>`).join("") : ""}${sectionGroups(v)}${sectionMedia(v)}${(v.parts || []).map(pt => `${pt.body ? pt.body.split("\n\n").map(t => `<p>${rich(t)}</p>`).join("") : ""}${sectionMedia(Object.assign({heading: v.heading}, pt))}`).join("")}${sectionLink(v)}</section>`;
   }
   function storyFigure(f) {
     return `<figure${f.width ? ` style="max-width:${esc(f.width)}"` : ''}><a class="figure-link" href="${safe(f.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(f.alt)}"><img src="${safe(f.src)}" alt="${esc(f.alt)}" loading="lazy" decoding="async"></a><figcaption>${esc(f.caption)}</figcaption></figure>`;
@@ -178,7 +178,7 @@
       ? `<a class="btn-primary" href="${safe(first.url)}" target="_blank" rel="noopener noreferrer">${esc(first.label)} ↗</a>`
       : (p.id === 'hanging-ribbon' ? '<a class="btn-primary" href="#publications">Publications →</a>' : '');
     const status = [p.badge, p.role].filter(Boolean).map(esc).join(' · ');
-    const roleSection = hasRoles ? `<section class="detail-block" id="detail-role"><h2>My role</h2><div class="role-grid">${p.roles.map((r, i) => `<div class="role-card"><span class="role-num">${String(i + 1).padStart(2, '0')}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}</div></section>` : '';
+    const roleSection = hasRoles ? `<section class="detail-block" id="detail-role"><h2>${esc(p.rolesHeading || 'My role')}</h2><div class="role-grid">${p.roles.map((r, i) => `<div class="role-card"><span class="role-num">${String(i + 1).padStart(2, '0')}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}</div></section>` : '';
     const statSection = stats.length ? `<section class="detail-block" id="detail-results"><h2>At a glance</h2><div class="stat-grid">${stats.map(s => `<div class="stat-card"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join('')}</div></section>` : '';
     const head = sections.slice(0, 1).map((v, i) => sectionBlock(v, i)).join('');
     const rest = sections.slice(1).map((v, i) => sectionBlock(v, i + 1)).join('');
@@ -189,7 +189,7 @@
     }));
     const idx = [];
     if (sections[0]) idx.push(['detail-0', sections[0].heading]);
-    if (hasRoles) idx.push(['detail-role', 'My role']);
+    if (hasRoles) idx.push(['detail-role', p.rolesHeading || 'My role']);
     if (stats.length) idx.push(['detail-results', 'At a glance']);
     sections.slice(1).forEach((v, i) => idx.push(['detail-' + (i + 1), v.heading]));
     index(idx, true);

@@ -225,27 +225,36 @@ window.PORTFOLIO = {
       "sections": [
         {
           "heading": "What is tip flutter?",
-          "body": "Tip flutter is the self-sustained flapping of the free end of a slender, flexible structure in a flow, such as a flag or a ribbon hanging in an air stream. Rather than the whole body oscillating, the motion is concentrated in a finite active length near the free end, while the upper part stays nearly still. In a long hanging ribbon, this tip motion can look highly irregular even close to onset, which raises the question of how such broadband irregularity arises.\n\nFlag flutter is a classical problem of fluid–structure interaction. As the flow speed U rises, a flag passes from a stable, straight state to periodic (regular) flutter and then to chaotic flutter. Earlier studies organized these regimes on maps that assume the whole flag takes part in the motion.\n\nA long hanging ribbon does not follow this picture. Its own weight creates a tension that is largest at the clamped top and falls to zero at the free end, which keeps the upper part nearly straight. Balancing bending stiffness against this tension gives the elasto-gravity length ζ = (B/ρ_{s}hgw)^{1/3}, where B is the bending stiffness of the ribbon, ρ_{s} its density, h its thickness, w its width, and g the gravitational acceleration. When ζ ≥ L, with L the ribbon length, the whole ribbon flutters (global flutter). When ζ < L, the fluttering region shrinks to a length set by ζ near the free end, and this is tip flutter.",
-          "width": "600px",
-          "fit": true,
-          "gallery": [
+          "body": "Tip flutter is the self-sustained flapping of the free end of a slender, flexible structure in a flow, such as a flag or a ribbon hanging in an air stream. Rather than the whole body oscillating, the motion is concentrated in a finite active length near the free end, while the upper part stays nearly still. In a long hanging ribbon, this tip motion can look highly irregular even close to onset, which raises the question of how such broadband irregularity arises.",
+          "media": "assets/hanging-ribbon/plane-banner.mp4",
+          "mediaAlt": "Banner towed behind an aircraft, with a flattened upstream region and an active region near the free end labeled",
+          "caption": "A banner towed behind an aircraft. Tension keeps the upstream part flat, and only the region near the free end flutters.",
+          "width": "720px",
+          "parts": [
             {
-              "media": "assets/hanging-ribbon/global-flutter.mp4",
-              "ratio": 0.574,
-              "mediaAlt": "High-speed video of global flutter, in which the whole ribbon flaps",
-              "caption": "Global flutter (ζ ≥ L). The whole ribbon takes part, U = 9.4 m/s."
-            },
-            {
-              "media": "assets/hanging-ribbon/tip-flutter-onset.mp4",
-              "ratio": 0.622,
-              "mediaAlt": "Fluorescent ribbon showing tip flutter confined near the free end",
-              "caption": "Tip flutter (ζ < L). Only the free end moves, at onset U = 2.8 m/s."
+              "body": "Flag flutter is a classical problem of fluid–structure interaction. As the flow speed U rises, a flag passes from a stable, straight state to periodic (regular) flutter and then to chaotic flutter. Earlier studies organized these regimes on maps that assume the whole flag takes part in the motion.\n\nA long hanging ribbon does not follow this picture. Its own weight creates a tension that is largest at the clamped top and falls to zero at the free end, which keeps the upper part nearly straight. Balancing bending stiffness against this tension gives the elasto-gravity length ζ = (B/ρ_{s}hgw)^{1/3}, where B is the bending stiffness of the ribbon, ρ_{s} its density, h its thickness, w its width, and g the gravitational acceleration. When ζ ≥ L, with L the ribbon length, the whole ribbon flutters (global flutter). When ζ < L, the fluttering region shrinks to a length set by ζ near the free end, and this is tip flutter.",
+              "fit": true,
+              "width": "600px",
+              "gallery": [
+                {
+                  "media": "assets/hanging-ribbon/global-flutter.mp4",
+                  "ratio": 0.574,
+                  "mediaAlt": "High-speed video of global flutter, in which the whole ribbon flaps",
+                  "caption": "Global flutter (ζ ≥ L). The whole ribbon takes part, U = 9.4 m/s."
+                },
+                {
+                  "media": "assets/hanging-ribbon/tip-flutter-onset.mp4",
+                  "ratio": 0.622,
+                  "mediaAlt": "Fluorescent ribbon showing tip flutter confined near the free end",
+                  "caption": "Tip flutter (ζ < L). Only the free end moves, at onset U = 2.8 m/s."
+                }
+              ]
             }
           ]
         },
         {
           "heading": "Research focus",
-          "body": "Investigate flutter dynamics in a long hanging ribbon by combining wind-tunnel experiments, motion reconstruction, and physical modeling.\n\nTip flutter behaves unusually already at onset. Instead of the periodic limit cycle expected at a flutter threshold, the tip moves in a broadband, aperiodic way. Its phase portrait is irregular, and its trajectory resembles that of chaotic flutter. This observation raises three questions.\n\n**1.** What sets the spatial extent of the active region?\n\n**2.** Does the irregular signal at onset reflect nonlinear chaos, or can it arise from linear dynamics?\n\n**3.** Despite its localization, does tip flutter belong to the same flutter regime as global flutter?",
+          "body": "Investigate flutter dynamics in a long hanging ribbon by combining wind-tunnel experiments, motion reconstruction, and physical modeling.\n\nTip flutter behaves unusually already at onset. Instead of the periodic limit cycle expected at a flutter threshold, the tip moves in a broadband, aperiodic way. Its phase portrait is irregular, and its trajectory resembles that of chaotic flutter.",
           "media": "assets/hanging-ribbon/onset-signal.png",
           "mediaAlt": "Four panels of the tip motion at onset: ribbon profiles, phase portrait, tip trajectory and tip displacement over time",
           "caption": "Tip motion at onset (U = 2.8 m/s). (a) Ribbon profiles, (b) phase portrait of the tip, (c) tip trajectory, (d) lateral tip displacement over time.",
@@ -291,6 +300,14 @@ window.PORTFOLIO = {
           ]
         },
         {
+          "heading": "Gravity sets the active length",
+          "body": "The Greenhill number Gr = ρ_{s}hwgL^{3}/B compares the weight of the ribbon with its bending stiffness. Since ζ/L = Gr^{−1/3}, the elasto-gravity argument predicts that the active region shrinks as Gr^{−1/3}. The active-region extents measured for 21 ribbon configurations follow this scaling with a prefactor of about 3.1. The size of the fluttering region is therefore set by gravity rather than by the total length of the ribbon.",
+          "media": "assets/hanging-ribbon/active-length-scaling.png",
+          "mediaAlt": "Log-log plot of the measured active length against the Greenhill number with a minus one-third power law",
+          "caption": "Measured extent of the active region, ζ/L, against Gr for 21 ribbons (bars show the measured range). Dashed line, ζ/L ≈ 3.1 Gr^{−1/3}.",
+          "width": "620px"
+        },
+        {
           "heading": "Physical scaling & reduced-order model",
           "body": "Derived physical scaling relations and developed a reduced-order aeroelastic model. Validated theoretical predictions against experimental data.\n\nThe model treats the ribbon as a linear elastic beam under gravity-induced tension, driven by a quasi-steady aerodynamic load that keeps the added mass of the air. Projected onto gravity-loaded cantilever modes, it gives the critical aeroelastic mode at the measured onset, which is compared with experiment below.\n\nTo see the time signal this structure produces, the same equation was projected onto clamped–free cantilever modes, and the tip motion was rebuilt from twelve eigenbranches with their growth and decay rates set to zero. Although the model is entirely linear, the resulting tip signal is irregular and broadband. Several branches with different frequencies carry comparable energy (normalized evenness 0.91) and beat against one another at the tip.",
           "media": "",
@@ -309,14 +326,6 @@ window.PORTFOLIO = {
               "caption": "Model output over dimensionless time τ. (a) Tip displacement η at the free end (s = 1), with η the lateral displacement scaled by L. (b) Modal coefficients q_{k}."
             }
           ]
-        },
-        {
-          "heading": "Gravity sets the active length",
-          "body": "The Greenhill number Gr = ρ_{s}hwgL^{3}/B compares the weight of the ribbon with its bending stiffness. Since ζ/L = Gr^{−1/3}, the elasto-gravity argument predicts that the active region shrinks as Gr^{−1/3}. The active-region extents measured for 21 ribbon configurations follow this scaling with a prefactor of about 3.1. The size of the fluttering region is therefore set by gravity rather than by the total length of the ribbon.",
-          "media": "assets/hanging-ribbon/active-length-scaling.png",
-          "mediaAlt": "Log-log plot of the measured active length against the Greenhill number with a minus one-third power law",
-          "caption": "Measured extent of the active region, ζ/L, against Gr for 21 ribbons (bars show the measured range). Dashed line, ζ/L ≈ 3.1 Gr^{−1/3}.",
-          "width": "620px"
         },
         {
           "heading": "Multimode structure at onset",
@@ -432,32 +441,20 @@ window.PORTFOLIO = {
       "links": [],
       "roles": [
         {
-          "title": "Experimental setup",
-          "body": "Designed, fabricated, and assembled a custom vertical wind tunnel and modular test fixtures using CAD and 3D printing."
+          "title": "Experimental design",
+          "body": "Designed and built a custom vertical wind tunnel and test fixtures with CAD and 3D printing, and set up fluorescent high-speed imaging with MATLAB and Python tracking workflows."
         },
         {
-          "title": "Imaging & analysis",
-          "body": "Established high-speed imaging and tracking conditions, and built MATLAB and Python workflows for profile extraction and motion reconstruction."
+          "title": "Scaling & modeling",
+          "body": "Derived the elasto-gravity scaling of the active length, developed a reduced-order aeroelastic model, and tested the onset dynamics with modal, DMD/SVD and surrogate-data analyses."
         },
         {
-          "title": "Modeling & writing",
-          "body": "Derived scaling relations, developed a reduced-order aeroelastic model, and prepared the first-author manuscript."
+          "title": "Writing & presentation",
+          "body": "Prepared the first-author manuscript, now under review at Physical Review Fluids, and presented the work at three conferences, including two oral talks."
         }
       ],
-      "stats": [
-        {
-          "value": "PRFluids",
-          "label": "First-author manuscript · under review"
-        },
-        {
-          "value": "3",
-          "label": "Conference presentations · 2 oral"
-        },
-        {
-          "value": "373",
-          "label": "Flutter data points on one scaling curve · 34 from this work"
-        }
-      ]
+      "rolesHeading": "At a glance",
+      "stats": []
     },
     {
       "id": "collective-robotics",
