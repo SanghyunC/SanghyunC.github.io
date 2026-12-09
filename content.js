@@ -759,9 +759,9 @@ window.PORTFOLIO = {
       "period": "Spring 2024",
       "role": "Team Leader · Course Project",
       "badge": "Course grade: A+",
-      "media": "assets/covers/strength-machine.jpg",
-      "poster": "",
-      "mediaAlt": "GYMPAL smart band design concept",
+      "media": "assets/strength-machine/gympal-demo.mp4",
+      "poster": "assets/strength-machine/gympal-demo-poster.jpg",
+      "mediaAlt": "GYMPAL tempo-tracking test run",
       "mediaLabel": "Smart Strength Training Machine",
       "mediaHint": "Project image or video to be added",
       "sections": [
