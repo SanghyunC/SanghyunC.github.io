@@ -218,6 +218,7 @@ window.PORTFOLIO = {
       "role": "Graduate Researcher",
       "badge": "",
       "media": "assets/flutter_luminescence_4x3.mp4",
+      "heroRatio": "4/3",
       "poster": "",
       "mediaAlt": "Luminescence tracking of ribbon flutter",
       "mediaLabel": "Pseudochaotic Tip Flutter of a Long Hanging Ribbon",
@@ -293,9 +294,18 @@ window.PORTFOLIO = {
               "fit": true,
               "gallery": [
                 {
-                  "media": "assets/hanging-ribbon/experiment-extraction.mp4",
-                  "ratio": 2.229,
-                  "mediaAlt": "High-speed experiment video of the UV-lit ribbon next to the centerline extracted from it, playing in step"
+                  "media": "assets/hanging-ribbon/experiment-video.mp4",
+                  "ratio": 1.054,
+                  "sync": true,
+                  "mediaAlt": "High-speed video of the fluorescent ribbon under UV light, slowed to one tenth of real time",
+                  "caption": "Experiment video of the UV-lit ribbon (0.1× real time)."
+                },
+                {
+                  "media": "assets/hanging-ribbon/extracted-centerline.mp4",
+                  "ratio": 1.054,
+                  "sync": true,
+                  "mediaAlt": "Centerline of the ribbon extracted from each video frame",
+                  "caption": "Centerline extracted from each frame."
                 },
                 {
                   "media": "assets/flutter_line.mov",

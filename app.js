@@ -2,7 +2,18 @@
   'use strict';
   const d = window.PORTFOLIO;
   const main = document.getElementById('main');
-  new MutationObserver(() => main.querySelectorAll("video[autoplay]").forEach(v => { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); })).observe(main, {childList: true, subtree: true});
+  const syncVideos = () => main.querySelectorAll('.section-gallery').forEach(g => {
+    const vs = [...g.querySelectorAll('video[data-sync]')];
+    if (vs.length < 2 || g.dataset.synced) return;
+    g.dataset.synced = '1';
+    const lead = vs[0], rest = vs.slice(1);
+    const align = () => rest.forEach(v => {
+      if (Math.abs(v.currentTime - lead.currentTime) > 0.08) v.currentTime = lead.currentTime;
+      if (v.paused && !lead.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+    });
+    ['timeupdate', 'seeked', 'play'].forEach(e => lead.addEventListener(e, align));
+  });
+  new MutationObserver(() => { main.querySelectorAll("video[autoplay]").forEach(v => { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); }); syncVideos(); }).observe(main, {childList: true, subtree: true});
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const rich = value => esc(value).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>').replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
   const safe = url => {
@@ -38,7 +49,7 @@
     if (!src) body = `<div class="media-placeholder"><span class="symbol" aria-hidden="true">▷</span><b>${esc(p.mediaLabel)}</b><small>${esc(p.mediaHint)}</small></div>`;
     else if (/\.(mp4|webm|ogv)(?:\?.*)?$/i.test(p.media)) body = `<video autoplay muted loop playsinline preload="auto" ${p.poster ? `poster="${safe(p.poster)}"` : ''} aria-label="${esc(p.mediaAlt)}"><source src="${src}">Your browser does not support this video.</video>`;
     else body = `<img src="${src}" alt="${esc(p.mediaAlt)}" loading="lazy">`;
-    return `<div class="${detail ? 'hero-media' : 'project-media'}"><div class="media-box">${body}</div>${detail && p.mediaLink && p.mediaLink.url ? `<p class="media-caption"><a href="${safe(p.mediaLink.url)}" target="_blank" rel="noopener noreferrer">${esc(p.mediaLink.label || 'Link')} ↗</a></p>` : (detail || p.kind === 'research') ? `<p class="media-caption">${src ? esc(p.mediaAlt) : 'Visual material to be added.'}</p>` : ''}</div>`;
+    return `<div class="${detail ? 'hero-media' : 'project-media'}"><div class="media-box"${detail && p.heroRatio ? ` style="aspect-ratio:${esc(p.heroRatio)}"` : ''}>${body}</div>${detail && p.mediaLink && p.mediaLink.url ? `<p class="media-caption"><a href="${safe(p.mediaLink.url)}" target="_blank" rel="noopener noreferrer">${esc(p.mediaLink.label || 'Link')} ↗</a></p>` : (detail || p.kind === 'research') ? `<p class="media-caption">${src ? esc(p.mediaAlt) : 'Visual material to be added.'}</p>` : ''}</div>`;
   }
   function actions() {
     return `<div class="page-actions"><a href="#cv">Experience &amp; CV <span aria-hidden="true">↗</span></a>${external(d.links.scholar, 'Google Scholar')}</div>`;
@@ -118,7 +129,7 @@
     if (!src) return v.text ? `<figure class="section-media section-text"><p>${esc(v.text)}</p></figure>` : '';
     const alt = esc(v.mediaAlt || v.heading);
     const body = /\.(mp4|webm|ogv|mov)(?:\?.*)?$/i.test(v.media)
-      ? `<video autoplay muted loop playsinline ${v.controls ? 'controls ' : ''}preload="auto" ${v.poster ? `poster="${safe(v.poster)}"` : ''} aria-label="${alt}"><source src="${src}">Your browser does not support this video.</video>`
+      ? `<video autoplay muted loop playsinline ${v.sync ? 'data-sync ' : ''}${v.controls ? 'controls ' : ''}preload="auto" ${v.poster ? `poster="${safe(v.poster)}"` : ''} aria-label="${alt}"><source src="${src}">Your browser does not support this video.</video>`
       : `<img src="${src}" alt="${alt}" loading="lazy">`;
     const style = [v.ratio ? `flex:${Number(v.ratio)} 1 0` : '', v.width ? `max-width:${esc(v.width)};margin-left:auto;margin-right:auto` : ''].filter(Boolean).join(';');
     return `<figure class="section-media"${style ? ` style="${style}"` : ''}>${body}${v.caption ? `<figcaption>${rich(v.caption)}</figcaption>` : ''}</figure>`;
