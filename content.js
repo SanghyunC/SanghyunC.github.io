@@ -471,7 +471,7 @@ window.PORTFOLIO = {
           "body": "Prepared the first-author manuscript, now under review at Physical Review Fluids, and presented the work at three conferences, including two oral talks."
         }
       ],
-      "rolesHeading": "At a glance",
+      "rolesHeading": "My role",
       "stats": []
     },
     {
