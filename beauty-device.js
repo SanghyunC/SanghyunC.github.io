@@ -40,17 +40,22 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Product Planning and Project Leadership",
-          "text": "I led product planning and market strategy for Team Quicksilver and coordinated the capstone development effort. I delivered the concept pitch and final presentation."
+          "heading": "Led Product Strategy",
+          "text": "I led product planning and market strategy for Team Quicksilver and coordinated development of the Porcelain home-care prototype."
         },
         {
           "type": "subsection",
-          "heading": "Prototype Development and Experiments",
-          "text": "I contributed to CAD-based hardware design and repeated experiments to construct an operating regime map. The prototype, mapping results, and visualizations represent the team’s combined work."
+          "heading": "Mapped Frequency and Voltage Settings",
+          "text": "I contributed to CAD hardware design and ran repeated experiments to map frequency and voltage settings against fat-layer thickness."
+        },
+        {
+          "type": "subsection",
+          "heading": "Built and Delivered the Pitch",
+          "text": "I built the pitch deck and narrative and delivered the concept pitch and final review to faculty, patent attorneys, and startup founders."
         },
         {
           "type": "paragraph",
-          "text": "The final presentation identifies Minjun Kim as the lead for mechanical design, prototype fabrication, and hardware/PCB development. The work combined product planning, mechanical design, sensing, and prototype implementation."
+          "text": "Minjun Kim led mechanical design, prototype fabrication, and hardware and PCB development. The prototype, mapping results, and visualizations were team outputs."
         }
       ]
     },
