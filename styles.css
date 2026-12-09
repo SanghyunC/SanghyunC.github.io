@@ -133,3 +133,41 @@ body.lb-lock{overflow:hidden}
 
 .detail-block sup,.detail-block sub{font-size:.72em;line-height:0}
 .detail-block .section-media+p,.detail-block .section-gallery+p{margin-top:18px}
+
+/* Contribution cards on project detail pages. */
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > :is(h2, p) {
+  flex: 0 0 100%;
+  margin: 0;
+}
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div {
+  flex: 1 1 12rem;
+  min-width: 0;
+  margin: 0;
+  padding: 16px 16px 18px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 6px;
+}
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div > h3 {
+  margin: 0 0 7px;
+  color: var(--ink);
+  font: 700 15px/1.35 var(--sans);
+}
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div > p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > p {
+  color: var(--muted);
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  :is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div { flex-basis: 100%; }
+}
