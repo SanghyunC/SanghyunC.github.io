@@ -33,6 +33,26 @@
       ]
     },
     {
+      "id": "sm-contributions",
+      "heading": "My Contributions",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Project Planning and Coordination",
+          "text": "I led project planning and coordinated prototype development and application development. I helped shape and refine the product concept around the needs of people training independently."
+        },
+        {
+          "type": "subsection",
+          "heading": "Pitch and Presentation",
+          "text": "I delivered the concept pitch and final presentation. The product concept, sensing materials, and application demonstrations represent the team’s combined work."
+        },
+        {
+          "type": "paragraph",
+          "text": "The final deck credits five team members: 허근영, 이준구, Sanghyun Cho (조상현), 이승준, and 도민주. My leadership and development responsibilities are also documented in my CV."
+        }
+      ]
+    },
+    {
       "id": "sm-needs",
       "heading": "User Needs and Product Direction",
       "blocks": [
@@ -271,26 +291,6 @@
             }
           ],
           "caption": "Feedback screens from final-pitch slide 15, showing a sample session summary and exercise-analysis interface."
-        }
-      ]
-    },
-    {
-      "id": "sm-contributions",
-      "heading": "My Contributions",
-      "blocks": [
-        {
-          "type": "subsection",
-          "heading": "Project Planning and Coordination",
-          "text": "I led project planning and coordinated prototype development and application development. I helped shape and refine the product concept around the needs of people training independently."
-        },
-        {
-          "type": "subsection",
-          "heading": "Pitch and Presentation",
-          "text": "I delivered the concept pitch and final presentation. The product concept, sensing materials, and application demonstrations represent the team’s combined work."
-        },
-        {
-          "type": "paragraph",
-          "text": "The final deck credits five team members: 허근영, 이준구, Sanghyun Cho (조상현), 이승준, and 도민주. My leadership and development responsibilities are also documented in my CV."
         }
       ]
     },
