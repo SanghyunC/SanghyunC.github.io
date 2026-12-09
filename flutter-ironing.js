@@ -40,17 +40,22 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Team Leadership and Development",
-          "text": "I led Team Ironing Man and coordinated development of the flutter-based ironing system, connecting the fluid–structure interaction research with the engineering application."
+          "heading": "Led a Six-Member Team",
+          "text": "I led Team Ironing Man in turning fluid–structure interaction research into a working flutter-based ironing mechanism."
         },
         {
           "type": "subsection",
-          "heading": "Experiments and Presentation",
-          "text": "I designed and conducted high-speed imaging experiments to characterize system performance and delivered the final presentation. The modeling, experimental results, and designs on this page represent the team’s combined work."
+          "heading": "Estimated Pressure from High-Speed Video",
+          "text": "I designed and ran high-speed imaging experiments, analyzed fabric flutter, and back-calculated pressure to set ironing parameters and assess feasibility."
+        },
+        {
+          "type": "subsection",
+          "heading": "Presented to KSME and LG",
+          "text": "I built and delivered the final presentation to a judging panel of former KSME presidents and LG Electronics representatives."
         },
         {
           "type": "paragraph",
-          "text": "Team Ironing Man received the Bronze Prize at the 4th KSME–LG Electronics Future Home Tech Challenge."
+          "text": "Team Ironing Man won the Bronze Prize at the 4th KSME–LG Electronics Future Home Tech Challenge. The modeling, experimental results, and designs were team outputs."
         }
       ]
     },
