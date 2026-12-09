@@ -56,6 +56,30 @@
       ]
     },
     {
+      "id": "kzg-results",
+      "heading": "Results",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Published Tutorial and Sepolia Execution Example",
+          "text": "The four-member team produced a published technical tutorial, a companion TypeScript repository, and a Sepolia execution example. The tutorial shows how to encode a payload, generate a KZG commitment and proof with viem, and submit a blob transaction."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Read the published tutorial",
+              "url": "https://medium.com/@vladislav.lenskii/blob-transaction-sending-tutorial-kzg-explanation-3b6b84510916"
+            },
+            {
+              "label": "View the companion repository",
+              "url": "https://github.com/rrhlrmrr/BlobTransactionTutorial/tree/main"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kzg-context",
       "heading": "Why Blob Transactions Need Commitments",
       "blocks": [
