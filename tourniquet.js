@@ -48,6 +48,26 @@
       ]
     },
     {
+      "id": "my-contributions",
+      "heading": "My Contributions",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Device Development",
+          "paragraphs": [
+            "I contributed to the development of the rapid-application tourniquet incorporating the snap-through mechanism."
+          ]
+        },
+        {
+          "type": "subsection",
+          "heading": "Experimental Setups and Data Collection",
+          "paragraphs": [
+            "I designed experimental setups, conducted experiments, and collected performance data. The prototype design and combined results presented on this page are the work of the team."
+          ]
+        }
+      ]
+    },
+    {
       "id": "mechanical-design",
       "heading": "Mechanical Design and Operating Principle",
       "blocks": [
@@ -177,26 +197,6 @@
           "heading": "User Experience",
           "paragraphs": [
             "Ten participants completed a questionnaire that included comfort ratings, usability-related questions, and open-ended feedback. Comfort was assessed immediately after application and after five minutes. The report labels the usability questionnaire as SUS; the figures show item-level responses rather than a conventional 0–100 SUS score."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "my-contributions",
-      "heading": "My Contributions",
-      "blocks": [
-        {
-          "type": "subsection",
-          "heading": "Device Development",
-          "paragraphs": [
-            "I contributed to the development of the rapid-application tourniquet incorporating the snap-through mechanism."
-          ]
-        },
-        {
-          "type": "subsection",
-          "heading": "Experimental Setups and Data Collection",
-          "paragraphs": [
-            "I designed experimental setups, conducted experiments, and collected performance data. The prototype design and combined results presented on this page are the work of the team."
           ]
         }
       ]
