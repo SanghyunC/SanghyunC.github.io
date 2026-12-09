@@ -210,14 +210,17 @@
       "heading": "Results",
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "The strongest reported result was the reduction in application time. Pressure, leakage, and user-feedback measurements provided additional preliminary evidence about the prototype’s behavior."
+          "type": "subsection",
+          "heading": "3.8 s Mean for First-Time Users",
+          "paragraphs": [
+            "In the preliminary timing trials, the snapband prototype averaged 3.8 s with participants who had no prior experience. The corresponding means were 137.0 s for the Israeli bandage and 200.8 s for the compression bandage."
+          ]
         },
         {
           "type": "subsection",
-          "heading": "Rapid Application",
+          "heading": "Application Time by Prior Experience",
           "paragraphs": [
-            "The report’s timing plots show a mean of 3.9 s for the prototype in the prior-experience comparison and 3.8 s in the comparison without previous experience. The corresponding bandage means were substantially longer."
+            "In the comparison with users who had prior experience, the prototype averaged 3.9 s. The table shows the means reported in Figure 6 for both groups."
           ]
         },
         {
