@@ -210,6 +210,10 @@
       "heading": "Results",
       "blocks": [
         {
+          "type": "paragraph",
+          "text": "Course Grade · A+"
+        },
+        {
           "type": "subsection",
           "heading": "3.8 s Mean for First-Time Users",
           "paragraphs": [
