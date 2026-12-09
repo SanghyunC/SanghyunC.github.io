@@ -38,17 +38,22 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Project Planning and Coordination",
-          "text": "I led project planning and coordinated prototype development and application development. I helped shape and refine the product concept around the needs of people training independently."
+          "heading": "Proposed Velocity-Based Training for Beginners",
+          "text": "I proposed using motion and tempo sensing to make velocity-based training more accessible to people training independently."
         },
         {
           "type": "subsection",
-          "heading": "Pitch and Presentation",
-          "text": "I delivered the concept pitch and final presentation. The product concept, sensing materials, and application demonstrations represent the team’s combined work."
+          "heading": "Led Prototype and App Development",
+          "text": "I led project planning and coordinated prototype and app development, linking a wearable motion-sensing concept to workout planning, rep and tempo tracking, and session feedback."
+        },
+        {
+          "type": "subsection",
+          "heading": "Built and Delivered the Pitch",
+          "text": "I developed the pitch deck and narrative and presented the concept pitch and final presentation to faculty and peers."
         },
         {
           "type": "paragraph",
-          "text": "The final deck credits five team members: 허근영, 이준구, Sanghyun Cho (조상현), 이승준, and 도민주. My leadership and development responsibilities are also documented in my CV."
+          "text": "The project concept, sensing materials, and app demonstrations were developed by 허근영, 이준구, Sanghyun Cho (조상현), 이승준, and 도민주."
         }
       ]
     },
