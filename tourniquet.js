@@ -202,16 +202,6 @@
           "paragraphs": [
             "Ten participants completed a questionnaire that included comfort ratings, usability-related questions, and open-ended feedback. Comfort was assessed immediately after application and after five minutes. The report labels the usability questionnaire as SUS; the figures show item-level responses rather than a conventional 0–100 SUS score."
           ]
-        }
-      ]
-    },
-    {
-      "id": "results",
-      "heading": "Results",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Course Grade · A+"
         },
         {
           "type": "subsection",
@@ -384,6 +374,16 @@
           "caption": "Usability-question responses as plotted in the report. The displayed item scores should not be interpreted as a validated 0–100 SUS result.",
           "alt": "Grouped bars comparing usability-related responses for the prototype and two bandage devices.",
           "width": "600px"
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "Results",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Course Grade · A+"
         }
       ]
     },
