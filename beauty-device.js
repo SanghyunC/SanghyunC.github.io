@@ -35,6 +35,26 @@
       ]
     },
     {
+      "id": "bd-contributions",
+      "heading": "My Contributions",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Product Planning and Project Leadership",
+          "text": "I led product planning and market strategy for Team Quicksilver and coordinated the capstone development effort. I delivered the concept pitch and final presentation."
+        },
+        {
+          "type": "subsection",
+          "heading": "Prototype Development and Experiments",
+          "text": "I contributed to CAD-based hardware design and repeated experiments to construct an operating regime map. The prototype, mapping results, and visualizations represent the team’s combined work."
+        },
+        {
+          "type": "paragraph",
+          "text": "The final presentation identifies Minjun Kim as the lead for mechanical design, prototype fabrication, and hardware/PCB development. The work combined product planning, mechanical design, sensing, and prototype implementation."
+        }
+      ]
+    },
+    {
       "id": "bd-system",
       "heading": "System Architecture and Prototype",
       "blocks": [
@@ -221,26 +241,6 @@
         {
           "type": "paragraph",
           "text": "The proposed Tip ID step links the installed interface to its measurement and control settings. Interface validation across tip sizes is part of the next development stage."
-        }
-      ]
-    },
-    {
-      "id": "bd-contributions",
-      "heading": "My Contributions",
-      "blocks": [
-        {
-          "type": "subsection",
-          "heading": "Product Planning and Project Leadership",
-          "text": "I led product planning and market strategy for Team Quicksilver and coordinated the capstone development effort. I delivered the concept pitch and final presentation."
-        },
-        {
-          "type": "subsection",
-          "heading": "Prototype Development and Experiments",
-          "text": "I contributed to CAD-based hardware design and repeated experiments to construct an operating regime map. The prototype, mapping results, and visualizations represent the team’s combined work."
-        },
-        {
-          "type": "paragraph",
-          "text": "The final presentation identifies Minjun Kim as the lead for mechanical design, prototype fabrication, and hardware/PCB development. The work combined product planning, mechanical design, sensing, and prototype implementation."
         }
       ]
     },
