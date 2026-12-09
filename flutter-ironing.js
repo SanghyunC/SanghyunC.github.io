@@ -35,6 +35,26 @@
       ]
     },
     {
+      "id": "fi-contribution",
+      "heading": "My Contributions",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Team Leadership and Development",
+          "text": "I led Team Ironing Man and coordinated development of the flutter-based ironing system, connecting the fluid–structure interaction research with the engineering application."
+        },
+        {
+          "type": "subsection",
+          "heading": "Experiments and Presentation",
+          "text": "I designed and conducted high-speed imaging experiments to characterize system performance and delivered the final presentation. The modeling, experimental results, and designs on this page represent the team’s combined work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Team Ironing Man received the Bronze Prize at the 4th KSME–LG Electronics Future Home Tech Challenge."
+        }
+      ]
+    },
+    {
       "id": "fi-principle",
       "heading": "Physical Principle and Modeling",
       "blocks": [
@@ -276,26 +296,6 @@
         {
           "type": "paragraph",
           "text": "The time ratio describes the two reported treatment durations. It does not by itself quantify energy savings or establish performance across all garments. The proposal lists nominal power figures but does not report measured electrical energy."
-        }
-      ]
-    },
-    {
-      "id": "fi-contribution",
-      "heading": "My Contributions",
-      "blocks": [
-        {
-          "type": "subsection",
-          "heading": "Team Leadership and Development",
-          "text": "I led Team Ironing Man and coordinated development of the flutter-based ironing system, connecting the fluid–structure interaction research with the engineering application."
-        },
-        {
-          "type": "subsection",
-          "heading": "Experiments and Presentation",
-          "text": "I designed and conducted high-speed imaging experiments to characterize system performance and delivered the final presentation. The modeling, experimental results, and designs on this page represent the team’s combined work."
-        },
-        {
-          "type": "paragraph",
-          "text": "Team Ironing Man received the Bronze Prize at the 4th KSME–LG Electronics Future Home Tech Challenge."
         }
       ]
     },
