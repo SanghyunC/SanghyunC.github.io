@@ -134,40 +134,70 @@ body.lb-lock{overflow:hidden}
 .detail-block sup,.detail-block sub{font-size:.72em;line-height:0}
 .detail-block .section-media+p,.detail-block .section-gallery+p{margin-top:18px}
 
-/* Contribution cards on project detail pages. */
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) {
+/* My Contributions and Results on project detail pages. */
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
 }
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > :is(h2, p) {
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > :is(h2, p, ul) {
   flex: 0 0 100%;
   margin: 0;
 }
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div {
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > div {
   flex: 1 1 12rem;
   min-width: 0;
   margin: 0;
-  padding: 16px 16px 18px;
-  background: var(--soft);
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--accent);
-  border-radius: 6px;
 }
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div > h3 {
-  margin: 0 0 7px;
-  color: var(--ink);
-  font: 700 15px/1.35 var(--sans);
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > h2,
+main .case-study #results > h2 {
+  color: #173e4b;
+  font-weight: 600;
 }
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div > p {
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div {
+  padding: 18px 18px 20px;
+  background: #eef7f8;
+  border: 1px solid #c9e0e3;
+  border-top: 4px solid var(--accent);
+  border-radius: 7px;
+  box-shadow: 0 3px 12px rgba(18, 67, 83, .08);
+}
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div > h3 {
+  margin: 0 0 8px;
+  color: #123c49;
+  font: 700 16px/1.35 var(--sans);
+}
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div > p {
   margin: 0;
+  color: #334e59;
   font-size: 14px;
   line-height: 1.55;
 }
-:is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > p {
+main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > p {
   color: var(--muted);
   font-size: 13px;
 }
+main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div,
+main .case-study #results > h2 + .story-subsection {
+  padding: clamp(16px, 3vw, 24px);
+  background: #143e4b;
+  border-left: 5px solid #69cfcd;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(16, 60, 73, .14);
+}
+main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > h3,
+main .case-study #results > h2 + .story-subsection > h3 {
+  margin: 0 0 9px;
+  color: #fff;
+  font: 700 clamp(18px, 2vw, 23px)/1.28 var(--sans);
+}
+main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > p,
+main .case-study #results > h2 + .story-subsection > p {
+  margin: 0;
+  color: #e4f2f4;
+  font-size: 14px;
+  line-height: 1.6;
+}
 @media (max-width: 600px) {
-  :is(.flutter-ironing-study > #fi-contribution, .case-study > #my-contributions, .beauty-device-study > #bd-contributions, .strength-machine-study > #sm-contributions, .kzg-commitments-study > #kzg-contributions) > div { flex-basis: 100%; }
+  main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > div { flex-basis: 100%; }
 }
