@@ -36,6 +36,26 @@
       ]
     },
     {
+      "id": "kzg-contributions",
+      "heading": "My Contributions",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": "Mathematical Analysis",
+          "text": "I analyzed the mathematical foundations of KZG commitments and their connection to EIP-4844. My contribution focused on explaining polynomial evaluations and the commitment mechanism in the team’s technical article."
+        },
+        {
+          "type": "subsection",
+          "heading": "Technical Communication",
+          "text": "I contributed mathematical explanations within a four-member course team. The published tutorial combines that explanation with the team’s practical transaction walkthrough."
+        },
+        {
+          "type": "paragraph",
+          "text": "The project brought together abstract algebra, protocol reading, and developer-facing communication. The implementation and published article reflect the group’s combined work."
+        }
+      ]
+    },
+    {
       "id": "kzg-context",
       "heading": "Why Blob Transactions Need Commitments",
       "blocks": [
@@ -254,26 +274,6 @@
               "label": "Companion tutorial repository"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "kzg-contributions",
-      "heading": "My Contributions",
-      "blocks": [
-        {
-          "type": "subsection",
-          "heading": "Mathematical Analysis",
-          "text": "I analyzed the mathematical foundations of KZG commitments and their connection to EIP-4844. My contribution focused on explaining polynomial evaluations and the commitment mechanism in the team’s technical article."
-        },
-        {
-          "type": "subsection",
-          "heading": "Technical Communication",
-          "text": "I contributed mathematical explanations within a four-member course team. The published tutorial combines that explanation with the team’s practical transaction walkthrough."
-        },
-        {
-          "type": "paragraph",
-          "text": "The project brought together abstract algebra, protocol reading, and developer-facing communication. The implementation and published article reflect the group’s combined work."
         }
       ]
     },
