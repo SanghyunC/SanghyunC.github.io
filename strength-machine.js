@@ -26,9 +26,10 @@
         },
         {
           "type": "figure",
-          "src": "band-design-concept.png",
+          "src": "../covers/strength-machine-full.svg",
+          "fullWidth": true,
           "alt": "GYMPAL-branded wrist-band design rendered against a blue background.",
-          "caption": "GYMPAL Smart Band industrial design concept from the final pitch."
+          "caption": "GYMPAL Smart Band concept rendering."
         }
       ]
     },
@@ -64,16 +65,6 @@
         {
           "type": "paragraph",
           "text": "Course Grade · A+"
-        },
-        {
-          "type": "subsection",
-          "heading": "39-Second Tempo-Tracking Test Run",
-          "text": "The tempo-tracking script ran on the project module and displayed a live motion plot, repetition counts, and tempo scores during the recorded test."
-        },
-        {
-          "type": "subsection",
-          "heading": "Workout Assistant App Demo",
-          "text": "The app demo showed exercise planning, rep and tempo tracking, a rest timer, session logs, and feedback."
         }
       ]
     },
@@ -398,7 +389,7 @@
   };
   const anchor = id => '#project/strength-machine/section/' + encodeURIComponent(id);
   function image(item) {
-    return `<a class="sm-image-link" href="${asset(item.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(item.alt)}"><img src="${asset(item.src)}" alt="${esc(item.alt)}" loading="lazy" decoding="async"></a>`;
+    return `<a class="sm-image-link"${item.fullWidth ? ' style="padding:0"' : ''} href="${asset(item.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(item.alt)}"><img src="${asset(item.src)}" alt="${esc(item.alt)}" loading="lazy" decoding="async"${item.fullWidth ? ' style="display:block;width:100%;height:auto;max-height:none"' : ''}></a>`;
   }
   function video(item) {
     const auto = item.autoplay && !reduceMotion();
