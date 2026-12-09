@@ -61,14 +61,14 @@
       "blocks": [
         {
           "type": "subsection",
-          "heading": "Published Tutorial and Sepolia Execution Example",
-          "text": "The four-member team produced a published technical tutorial, a companion TypeScript repository, and a Sepolia execution example. The tutorial shows how to encode a payload, generate a KZG commitment and proof with viem, and submit a blob transaction."
+          "heading": "Co-Wrote a Published Technical Article",
+          "text": "I wrote the mathematical explanations for our four-member team’s published article. It pairs the theory of KZG commitments with a TypeScript and viem walkthrough for sending an EIP-4844 blob transaction on Sepolia."
         },
         {
           "type": "links",
           "items": [
             {
-              "label": "Read the published tutorial",
+              "label": "Read the published article",
               "url": "https://medium.com/@vladislav.lenskii/blob-transaction-sending-tutorial-kzg-explanation-3b6b84510916"
             },
             {
