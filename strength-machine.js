@@ -62,6 +62,10 @@
       "heading": "Results",
       "blocks": [
         {
+          "type": "paragraph",
+          "text": "Course Grade · A+"
+        },
+        {
           "type": "subsection",
           "heading": "39-Second Tempo-Tracking Test Run",
           "text": "The tempo-tracking script ran on the project module and displayed a live motion plot, repetition counts, and tempo scores during the recorded test."
@@ -70,10 +74,6 @@
           "type": "subsection",
           "heading": "Workout Assistant App Demo",
           "text": "The app demo showed exercise planning, rep and tempo tracking, a rest timer, session logs, and feedback."
-        },
-        {
-          "type": "paragraph",
-          "text": "The course project earned an A+."
         }
       ]
     },
