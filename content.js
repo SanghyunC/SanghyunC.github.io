@@ -233,22 +233,8 @@ window.PORTFOLIO = {
           "parts": [
             {
               "body": "Flag flutter is a classical problem of fluid–structure interaction. As the flow speed U rises, a flag passes from a stable, straight state to periodic (regular) flutter and then to chaotic flutter. Earlier studies organized these regimes on maps that assume the whole flag takes part in the motion.\n\nA long hanging ribbon does not follow this picture. Its own weight creates a tension that is largest at the clamped top and falls to zero at the free end, which keeps the upper part nearly straight. Balancing bending stiffness against this tension gives the elasto-gravity length ζ = (B/ρ_{s}hgw)^{1/3}, where B is the bending stiffness of the ribbon, ρ_{s} its density, h its thickness, w its width, and g the gravitational acceleration. When ζ ≥ L, with L the ribbon length, the whole ribbon flutters (global flutter). When ζ < L, the fluttering region shrinks to a length set by ζ near the free end, and this is tip flutter.",
-              "fit": true,
-              "width": "600px",
-              "gallery": [
-                {
-                  "media": "assets/hanging-ribbon/global-flutter.mp4",
-                  "ratio": 0.574,
-                  "mediaAlt": "High-speed video of global flutter, in which the whole ribbon flaps",
-                  "caption": "Global flutter (ζ ≥ L). The whole ribbon takes part, U = 9.4 m/s."
-                },
-                {
-                  "media": "assets/hanging-ribbon/tip-flutter-onset.mp4",
-                  "ratio": 0.622,
-                  "mediaAlt": "Fluorescent ribbon showing tip flutter confined near the free end",
-                  "caption": "Tip flutter (ζ < L). Only the free end moves, at onset U = 2.8 m/s."
-                }
-              ]
+              "media": "assets/hanging-ribbon/global-vs-tip-flutter.mp4",
+              "mediaAlt": "Global flutter, where the whole ribbon flaps at U = 9.4 m/s, beside tip flutter, where only a region of size zeta near the free end flaps at onset U = 2.8 m/s, each with a sketch"
             }
           ]
         },
@@ -291,20 +277,21 @@ window.PORTFOLIO = {
           "width": "520px",
           "parts": [
             {
-              "fit": true,
+              "media": "assets/hanging-ribbon/experiment-extraction.mp4",
               "width": "720px",
+              "mediaAlt": "High-speed experiment video of the UV-lit ribbon next to the centerline extracted from it, playing in step"
+            },
+            {
               "gallery": [
                 {
-                  "media": "assets/hanging-ribbon/experiment-video.mp4",
-                  "ratio": 1.054,
-                  "mediaAlt": "High-speed video of the fluorescent ribbon under UV light, slowed to one tenth of real time",
-                  "caption": "Experiment video of the UV-lit ribbon (0.1× real time)."
+                  "media": "assets/flutter_luminescence.mp4",
+                  "mediaAlt": "High-speed video of the luminescent ribbon during tip flutter",
+                  "caption": "Luminescence tracking of ribbon flutter"
                 },
                 {
-                  "media": "assets/hanging-ribbon/extracted-centerline.mp4",
-                  "ratio": 1.054,
-                  "mediaAlt": "Centerline of the ribbon extracted from each video frame",
-                  "caption": "Centerline extracted from each frame."
+                  "media": "assets/flutter_line.mov",
+                  "mediaAlt": "Ribbon shape extracted from the high-speed video",
+                  "caption": "Ribbon tracking result"
                 }
               ]
             }
