@@ -151,25 +151,23 @@ main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-cont
 }
 main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions, #fi-results, #bd-results, #sm-results, #kzg-results) > h2,
 main .case-study #results > h2 {
-  color: #173e4b;
+  color: var(--ink);
   font-weight: 600;
 }
 main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div {
   padding: 18px 18px 20px;
-  background: #eef7f8;
-  border: 1px solid #c9e0e3;
-  border-top: 4px solid var(--accent);
+  background: #f8f8f8;
+  border: 1px solid var(--line);
   border-radius: 7px;
-  box-shadow: 0 3px 12px rgba(18, 67, 83, .08);
 }
 main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div > h3 {
   margin: 0 0 8px;
-  color: #123c49;
+  color: var(--ink);
   font: 700 16px/1.35 var(--sans);
 }
 main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-contributions, #kzg-contributions) > div > p {
   margin: 0;
-  color: #334e59;
+  color: #4b5259;
   font-size: 14px;
   line-height: 1.55;
 }
@@ -180,21 +178,20 @@ main section:is(#fi-contribution, #my-contributions, #bd-contributions, #sm-cont
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div,
 main .case-study #results > .story-subsection:first-of-type {
   padding: clamp(16px, 3vw, 24px);
-  background: #143e4b;
-  border-left: 5px solid #69cfcd;
-  border-radius: 8px;
-  box-shadow: 0 4px 14px rgba(16, 60, 73, .14);
+  background: #f8f8f8;
+  border: 1px solid var(--line);
+  border-radius: 7px;
 }
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > h3,
 main .case-study #results > .story-subsection:first-of-type > h3 {
   margin: 0 0 9px;
-  color: #fff;
+  color: var(--ink);
   font: 700 clamp(18px, 2vw, 23px)/1.28 var(--sans);
 }
 main section:is(#fi-results, #bd-results, #sm-results, #kzg-results) > div > p,
 main .case-study #results > .story-subsection:first-of-type > p {
   margin: 0;
-  color: #e4f2f4;
+  color: #4b5259;
   font-size: 14px;
   line-height: 1.6;
 }
@@ -205,9 +202,8 @@ main .case-study #results > .story-subsection:first-of-type > p {
 main section:is(#bd-results, #sm-results) > h2 + p,
 main .case-study #results > h2 + p {
   margin: 0;
-  padding: 4px 0 4px 12px;
-  border-left: 3px solid var(--accent);
-  color: #123c49;
+  padding: 4px 0;
+  color: var(--ink);
   font: 700 16px/1.35 var(--sans);
 }
 main .case-study #results > h2 + p {
