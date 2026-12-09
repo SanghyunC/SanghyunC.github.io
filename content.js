@@ -233,8 +233,21 @@ window.PORTFOLIO = {
           "parts": [
             {
               "body": "Flag flutter is a classical problem of fluid–structure interaction. As the flow speed U rises, a flag passes from a stable, straight state to periodic (regular) flutter and then to chaotic flutter. Earlier studies organized these regimes on maps that assume the whole flag takes part in the motion.\n\nA long hanging ribbon does not follow this picture. Its own weight creates a tension that is largest at the clamped top and falls to zero at the free end, which keeps the upper part nearly straight. Balancing bending stiffness against this tension gives the elasto-gravity length ζ = (B/ρ_{s}hgw)^{1/3}, where B is the bending stiffness of the ribbon, ρ_{s} its density, h its thickness, w its width, and g the gravitational acceleration. When ζ ≥ L, with L the ribbon length, the whole ribbon flutters (global flutter). When ζ < L, the fluttering region shrinks to a length set by ζ near the free end, and this is tip flutter.",
-              "media": "assets/hanging-ribbon/global-vs-tip-flutter.mp4",
-              "mediaAlt": "Global flutter, where the whole ribbon flaps at U = 9.4 m/s, beside tip flutter, where only a region of size zeta near the free end flaps at onset U = 2.8 m/s, each with a sketch"
+              "fit": true,
+              "gallery": [
+                {
+                  "media": "assets/hanging-ribbon/global-flutter-panel.mp4",
+                  "ratio": 1.242,
+                  "mediaAlt": "Sketch and high-speed video of global flutter, in which the whole ribbon flaps, at U = 9.4 m/s",
+                  "caption": "**Global flutter (ζ ≥ L).** The whole flag (L) participates in the flutter."
+                },
+                {
+                  "media": "assets/hanging-ribbon/tip-flutter-panel.mp4",
+                  "ratio": 1.181,
+                  "mediaAlt": "Sketch and high-speed video of tip flutter, in which only a region of size zeta near the free end flaps, at onset U = 2.8 m/s",
+                  "caption": "**Tip flutter (ζ < L).** The fluttering region is selected by the elasto-gravity localization scale (ζ)."
+                }
+              ]
             }
           ]
         },
