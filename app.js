@@ -164,7 +164,13 @@
     if (b.type === 'video-gallery') return `<div class="story-video-comparison"><div class="story-video-gallery">${b.items.map(v=>`<div><h4>${esc(v.label)}</h4>${storyVideo(v)}</div>`).join('')}</div><p class="comparison-note">${esc(b.caption)}</p></div>`;
     if (b.type === 'info') return `<ul style="margin:14px 0 22px;padding-left:18px;color:#626e78">${b.items.map(i=>`<li><strong>${esc(i[0])}:</strong> ${esc(i[1])}</li>`).join('')}</ul>`;
     if (b.type === 'paragraph') return `<p>${esc(b.text)}</p>`;
-    if (b.type === 'subsection') return `<div class="story-subsection"><h3>${esc(b.heading)}</h3>${b.paragraphs.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`;
+    if (b.type === 'subsection') {
+      const heading = Array.isArray(b.heading)
+        ? b.heading.map(part => `<span style="font-weight:${part.bold ? 700 : 400}${part.smaller ? ';font-size:calc(1em - 2pt)' : ''}">${esc(part.text)}</span>`).join('')
+        : esc(b.heading);
+      const paras = b.paragraphs || (b.text ? [b.text] : []);
+      return `<div class="story-subsection"><h3>${heading}</h3>${paras.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`;
+    }
     if (b.type === 'figure') return storyFigure(b);
     if (b.type === 'gallery') return `<figure><div class="story-gallery">${b.items.map(f=>`<a class="figure-link" href="${safe(f.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open figure: ${esc(f.alt)}"><img src="${safe(f.src)}" alt="${esc(f.alt)}" loading="lazy" decoding="async"></a>`).join('')}</div><figcaption>${esc(b.caption)}</figcaption></figure>`;
     if (b.type === 'table') return `<div class="story-table-wrap" role="region" aria-label="${esc(b.caption)}" tabindex="0"><table><caption>${esc(b.caption)}</caption><thead><tr>${b.headers.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map((c,i)=>i===0?`<th scope="row">${esc(c)}</th>`:`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;

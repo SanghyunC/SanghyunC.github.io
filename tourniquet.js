@@ -72,6 +72,22 @@
       ]
     },
     {
+      "id": "results",
+      "heading": "Results",
+      "blocks": [
+        {
+          "type": "subsection",
+          "heading": [
+            {"text":"Course Grade · "},
+            {"text":"A+","bold":true}
+          ],
+          "paragraphs": [
+            "Earned for this project in Introduction to Design of Medical Robots and Devices at Seoul National University (Spring 2025)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "mechanical-design",
       "heading": "Mechanical Design and Operating Principle",
       "blocks": [
@@ -374,16 +390,6 @@
           "caption": "Usability-question responses as plotted in the report. The displayed item scores should not be interpreted as a validated 0–100 SUS result.",
           "alt": "Grouped bars comparing usability-related responses for the prototype and two bandage devices.",
           "width": "600px"
-        }
-      ]
-    },
-    {
-      "id": "results",
-      "heading": "Results",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Course Grade · A+"
         }
       ]
     },
