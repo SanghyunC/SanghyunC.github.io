@@ -531,8 +531,8 @@ window.PORTFOLIO = {
         {
           "heading": "MuJoCo simulation",
           "body": "Building physics-based simulations of inter-module contact to evaluate how local interaction rules produce emergent behavior.",
-          "media": "assets/collective-robotics/interlock-knob-simulation.mp4",
-          "poster": "assets/collective-robotics/interlock-knob-simulation.jpg",
+          "media": "assets/collective-robotics/interlock-knob-simulation.mp4?v=2",
+          "poster": "assets/collective-robotics/interlock-knob-simulation.jpg?v=2",
           "controls": true,
           "mediaAlt": "MuJoCo simulation of two spine pads whose knobs switch the interlock on and off, with the pull-apart strength over time",
           "caption": ""
