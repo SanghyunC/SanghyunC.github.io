@@ -64,8 +64,12 @@
       "heading": "Results",
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "Course Grade · A+"
+          "type": "subsection",
+          "heading": [
+            {"text":"Course Grade: "},
+            {"text":"A+","bold":true}
+          ],
+          "text": "Interdisciplinary Capstone Design at Seoul National University (Spring 2026)."
         }
       ]
     },
@@ -314,7 +318,7 @@
   function block(b) {
     if (b.type === 'info') return `<ul style="margin:14px 0 22px;padding-left:18px;color:#626e78">${b.items.map(i=>`<li><strong>${esc(i[0])}:</strong> ${esc(i[1])}</li>`).join('')}</ul>`;
     if (b.type === 'paragraph') return `<p>${esc(b.text)}</p>`;
-    if (b.type === 'subsection') return `<div class="bd-subsection"><h3>${esc(b.heading)}</h3><p>${esc(b.text)}</p></div>`;
+    if (b.type === 'subsection') return `<div class="bd-subsection"><h3>${Array.isArray(b.heading) ? b.heading.map(part => `<span style="font-weight:${part.bold ? 700 : 400}${part.smaller ? ';font-size:calc(1em - 2pt)' : ''}">${esc(part.text)}</span>`).join('') : esc(b.heading)}</h3><p>${esc(b.text)}</p></div>`;
     if (b.type === 'figure') return `<figure>${image(b)}<figcaption>${esc(b.caption)}</figcaption></figure>`;
     if (b.type === 'video') return video(b);
     if (b.type === 'video-gallery') return `<div class="bd-video-group"><div class="bd-video-grid">${b.items.map(v=>`<div><h4>${esc(v.label)}</h4>${video(v)}</div>`).join('')}</div><p class="bd-caption">${esc(b.caption)}</p></div>`;
