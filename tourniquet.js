@@ -78,7 +78,7 @@
         {
           "type": "subsection",
           "heading": [
-            {"text":"Course Grade · "},
+            {"text":"Course Grade: "},
             {"text":"A+","bold":true}
           ],
           "paragraphs": [
