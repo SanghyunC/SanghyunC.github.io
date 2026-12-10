@@ -82,7 +82,7 @@
             {"text":"A+","bold":true}
           ],
           "paragraphs": [
-            "Earned for this project in Introduction to Design of Medical Robots and Devices at Seoul National University (Spring 2025)."
+            "Introduction to Design of Medical Robots and Devices at Seoul National University (Spring 2025)."
           ]
         }
       ]
