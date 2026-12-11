@@ -502,7 +502,46 @@ window.PORTFOLIO = {
           "body": "Designing and fabricating parametric 3D-printed snake-like robots and implementing decentralized, local-rule-based object grasping.",
           "media": "",
           "mediaAlt": "",
-          "caption": ""
+          "caption": "",
+          "stack": true,
+          "gallery": [
+            {
+              "fit": true,
+              "width": "560px",
+              "gallery": [
+                {
+                  "media": "assets/collective-robotics/oscillatory-motion.mp4",
+                  "poster": "assets/collective-robotics/oscillatory-motion.jpg",
+                  "controls": true,
+                  "mediaAlt": "Snake-like robot performing oscillatory motion (4x speed)",
+                  "caption": "Oscillatory motion",
+                  "ratio": 0.5625
+                },
+                {
+                  "media": "assets/collective-robotics/snake-like-motion.mp4",
+                  "poster": "assets/collective-robotics/snake-like-motion.jpg",
+                  "controls": true,
+                  "mediaAlt": "Snake-like robot performing snake-like motion (real time)",
+                  "caption": "Snake-like motion",
+                  "ratio": 0.5625
+                }
+              ]
+            },
+            {
+              "fit": true,
+              "width": "560px",
+              "gallery": [
+                {
+                  "media": "assets/collective-robotics/tape-roll-grasping.mp4",
+                  "poster": "assets/collective-robotics/tape-roll-grasping.jpg",
+                  "controls": true,
+                  "mediaAlt": "Snake-like robot wrapping around a tape roll with the local grasping rule (8x speed)",
+                  "caption": "Grasping a tape roll",
+                  "ratio": 1
+                }
+              ]
+            }
+          ]
         },
         {
           "heading": "Geometric interlocking & reconfiguration",
